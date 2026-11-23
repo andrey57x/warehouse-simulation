@@ -1,0 +1,6158 @@
+{
+  "metadata": {
+    "replications": 32,
+    "runs": 4800
+  },
+  "blocks": [
+    {
+      "preset": "balance",
+      "variant": "base",
+      "staff": {
+        "pickers": 3,
+        "lifts": 2,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.9998525943396226,
+            "shipped": 186.3125,
+            "late": 0.03125,
+            "unfinished": 0,
+            "mean_lead": 22.53650862038056,
+            "p90_lead": 29.7921875,
+            "util_pick": 0.38657335069444443,
+            "util_lifts": 0.3572146267361111,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.14061848958333334,
+            "avg_high_q": 0.01952690972222222,
+            "avg_pack_q": 0.8735872395833333,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0.03125
+          },
+          "otd": {
+            "mean": 0.9998525943396226,
+            "lo": 0.999551958513208,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 22.442069779886726,
+            "p90_lead": 29.4984375,
+            "util_pick": 0.3966644965277778,
+            "util_lifts": 0.3642458767361111,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.046336805555555555,
+            "avg_high_q": 0.033562282986111115,
+            "avg_pack_q": 0.8848122829861111,
+            "switches": 4.84375,
+            "transfer_min": 14.53125,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 22.51680278349274,
+            "p90_lead": 29.770833333333332,
+            "util_pick": 0.3964040798611111,
+            "util_lifts": 0.3640505642361111,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.03972439236111111,
+            "avg_high_q": 0.03836588541666667,
+            "avg_pack_q": 0.8964333767361111,
+            "switches": 4.71875,
+            "transfer_min": 14.15625,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 22.44893260190326,
+            "p90_lead": 29.580729166666668,
+            "util_pick": 0.3987478298611111,
+            "util_lifts": 0.3658083767361111,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.041869574652777776,
+            "avg_high_q": 0.03138346354166667,
+            "avg_pack_q": 0.8833203125,
+            "switches": 5.84375,
+            "transfer_min": 17.53125,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 22.514678304885493,
+            "p90_lead": 29.7703125,
+            "util_pick": 0.39757595486111114,
+            "util_lifts": 0.36492947048611113,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.03345269097222222,
+            "avg_high_q": 0.03704644097222222,
+            "avg_pack_q": 0.8966775173611111,
+            "switches": 5.28125,
+            "transfer_min": 15.84375,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "balance",
+      "variant": "worker",
+      "staff": {
+        "pickers": 4,
+        "lifts": 2,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 21.983016409200285,
+            "p90_lead": 29.0890625,
+            "util_pick": 0.2899300130208333,
+            "util_lifts": 0.3572146267361111,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.001896701388888889,
+            "avg_high_q": 0.01952690972222222,
+            "avg_pack_q": 0.8879253472222223,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 21.98928199316972,
+            "p90_lead": 29.083333333333332,
+            "util_pick": 0.2901741536458333,
+            "util_lifts": 0.35740993923611114,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.0018229166666666667,
+            "avg_high_q": 0.02050347222222222,
+            "avg_pack_q": 0.8850119357638889,
+            "switches": 0.15625,
+            "transfer_min": 0.46875,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 21.98928199316972,
+            "p90_lead": 29.083333333333332,
+            "util_pick": 0.2901741536458333,
+            "util_lifts": 0.35740993923611114,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.0018229166666666667,
+            "avg_high_q": 0.02050347222222222,
+            "avg_pack_q": 0.8850119357638889,
+            "switches": 0.15625,
+            "transfer_min": 0.46875,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 22.001364770030314,
+            "p90_lead": 29.1,
+            "util_pick": 0.29056477864583335,
+            "util_lifts": 0.3578005642361111,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.0016004774305555555,
+            "avg_high_q": 0.020686848958333334,
+            "avg_pack_q": 0.8858203125,
+            "switches": 0.40625,
+            "transfer_min": 1.21875,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 22.001364770030314,
+            "p90_lead": 29.1,
+            "util_pick": 0.29056477864583335,
+            "util_lifts": 0.3578005642361111,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.0016004774305555555,
+            "avg_high_q": 0.020686848958333334,
+            "avg_pack_q": 0.8858203125,
+            "switches": 0.40625,
+            "transfer_min": 1.21875,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "balance",
+      "variant": "lift",
+      "staff": {
+        "pickers": 3,
+        "lifts": 3,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.9998525943396226,
+            "shipped": 186.3125,
+            "late": 0.03125,
+            "unfinished": 0,
+            "mean_lead": 22.53650862038056,
+            "p90_lead": 29.7921875,
+            "util_pick": 0.38657335069444443,
+            "util_lifts": 0.23814308449074073,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.14061848958333334,
+            "avg_high_q": 0.01952690972222222,
+            "avg_pack_q": 0.8735872395833333,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0.03125
+          },
+          "otd": {
+            "mean": 0.9998525943396226,
+            "lo": 0.999551958513208,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 22.442069779886726,
+            "p90_lead": 29.4984375,
+            "util_pick": 0.3966644965277778,
+            "util_lifts": 0.24283058449074074,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.046336805555555555,
+            "avg_high_q": 0.033562282986111115,
+            "avg_pack_q": 0.8848122829861111,
+            "switches": 4.84375,
+            "transfer_min": 14.53125,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 22.51680278349274,
+            "p90_lead": 29.770833333333332,
+            "util_pick": 0.3964040798611111,
+            "util_lifts": 0.24270037615740742,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.03972439236111111,
+            "avg_high_q": 0.03836588541666667,
+            "avg_pack_q": 0.8964333767361111,
+            "switches": 4.71875,
+            "transfer_min": 14.15625,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 22.480061434095166,
+            "p90_lead": 29.616145833333334,
+            "util_pick": 0.40004991319444444,
+            "util_lifts": 0.24452329282407406,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.04386284722222222,
+            "avg_high_q": 0.03188585069444445,
+            "avg_pack_q": 0.8824131944444444,
+            "switches": 6.46875,
+            "transfer_min": 19.40625,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 22.58544149030487,
+            "p90_lead": 29.8515625,
+            "util_pick": 0.3999197048611111,
+            "util_lifts": 0.2444581886574074,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.04031141493055555,
+            "avg_high_q": 0.03525173611111111,
+            "avg_pack_q": 0.9013552517361111,
+            "switches": 6.40625,
+            "transfer_min": 19.21875,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "balance",
+      "variant": "both",
+      "staff": {
+        "pickers": 4,
+        "lifts": 3,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 21.983016409200285,
+            "p90_lead": 29.0890625,
+            "util_pick": 0.2899300130208333,
+            "util_lifts": 0.23814308449074073,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.001896701388888889,
+            "avg_high_q": 0.01952690972222222,
+            "avg_pack_q": 0.8879253472222223,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 21.98928199316972,
+            "p90_lead": 29.083333333333332,
+            "util_pick": 0.2901741536458333,
+            "util_lifts": 0.23827329282407408,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.0018229166666666667,
+            "avg_high_q": 0.02050347222222222,
+            "avg_pack_q": 0.8850119357638889,
+            "switches": 0.15625,
+            "transfer_min": 0.46875,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 21.98928199316972,
+            "p90_lead": 29.083333333333332,
+            "util_pick": 0.2901741536458333,
+            "util_lifts": 0.23827329282407408,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.0018229166666666667,
+            "avg_high_q": 0.02050347222222222,
+            "avg_pack_q": 0.8850119357638889,
+            "switches": 0.15625,
+            "transfer_min": 0.46875,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 21.989470010007935,
+            "p90_lead": 29.15625,
+            "util_pick": 0.29437337239583333,
+            "util_lifts": 0.2413331886574074,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.004665798611111111,
+            "avg_high_q": 0.0034743923611111113,
+            "avg_pack_q": 0.8991623263888889,
+            "switches": 2.84375,
+            "transfer_min": 8.53125,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 21.971755808736184,
+            "p90_lead": 29.118229166666666,
+            "util_pick": 0.29417805989583334,
+            "util_lifts": 0.24120298032407408,
+            "util_pack": 0.345498046875,
+            "avg_ground_q": 0.004303385416666667,
+            "avg_high_q": 0.0037966579861111113,
+            "avg_pack_q": 0.8948741319444444,
+            "switches": 2.71875,
+            "transfer_min": 8.15625,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "balance",
+      "variant": "packer",
+      "staff": {
+        "pickers": 3,
+        "lifts": 2,
+        "packers": 3
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.9998525943396226,
+            "shipped": 186.3125,
+            "late": 0.03125,
+            "unfinished": 0,
+            "mean_lead": 21.422524588011424,
+            "p90_lead": 28.5546875,
+            "util_pick": 0.38657335069444443,
+            "util_lifts": 0.3572146267361111,
+            "util_pack": 0.23033203125,
+            "avg_ground_q": 0.14061848958333334,
+            "avg_high_q": 0.01952690972222222,
+            "avg_pack_q": 0.43787217881944446,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0.03125
+          },
+          "otd": {
+            "mean": 0.9998525943396226,
+            "lo": 0.999551958513208,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 21.310935410151604,
+            "p90_lead": 28.250520833333333,
+            "util_pick": 0.3966644965277778,
+            "util_lifts": 0.3642458767361111,
+            "util_pack": 0.23033203125,
+            "avg_ground_q": 0.046336805555555555,
+            "avg_high_q": 0.033562282986111115,
+            "avg_pack_q": 0.4427625868055556,
+            "switches": 4.84375,
+            "transfer_min": 14.53125,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 21.336184958423477,
+            "p90_lead": 28.3453125,
+            "util_pick": 0.3964040798611111,
+            "util_lifts": 0.3640505642361111,
+            "util_pack": 0.23033203125,
+            "avg_ground_q": 0.04443901909722222,
+            "avg_high_q": 0.034266493055555555,
+            "avg_pack_q": 0.44547200520833335,
+            "switches": 4.71875,
+            "transfer_min": 14.15625,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 21.322060413190883,
+            "p90_lead": 28.381770833333334,
+            "util_pick": 0.3987478298611111,
+            "util_lifts": 0.3658083767361111,
+            "util_pack": 0.23033203125,
+            "avg_ground_q": 0.041869574652777776,
+            "avg_high_q": 0.03138346354166667,
+            "avg_pack_q": 0.44283311631944444,
+            "switches": 5.84375,
+            "transfer_min": 17.53125,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 1.0,
+            "shipped": 186.3125,
+            "late": 0,
+            "unfinished": 0,
+            "mean_lead": 21.34035564268718,
+            "p90_lead": 28.396354166666665,
+            "util_pick": 0.39744574652777775,
+            "util_lifts": 0.3648318142361111,
+            "util_pack": 0.23033203125,
+            "avg_ground_q": 0.03570421006944444,
+            "avg_high_q": 0.034226345486111115,
+            "avg_pack_q": 0.44772135416666664,
+            "switches": 5.21875,
+            "transfer_min": 15.65625,
+            "missed_intake": 0,
+            "missed_pick": 0,
+            "missed_pack": 0
+          },
+          "otd": {
+            "mean": 1.0,
+            "lo": 1.0,
+            "hi": 1
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0001474056603773602,
+            "lo": -0.0001532301660372082,
+            "hi": 0.0004480414867919286
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "ground",
+      "variant": "base",
+      "staff": {
+        "pickers": 3,
+        "lifts": 1,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 1
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.4662561090550408,
+            "shipped": 478.34375,
+            "late": 273,
+            "unfinished": 37.15625,
+            "mean_lead": 65.97491357533715,
+            "p90_lead": 105.7796875,
+            "util_pick": 0.806337890625,
+            "util_lifts": 0.4968923611111111,
+            "util_pack": 0.8881325954861111,
+            "avg_ground_q": 15.487085503472223,
+            "avg_high_q": 0.19100694444444444,
+            "avg_pack_q": 3.5043272569444444,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 248.5,
+            "missed_pack": 24.5
+          },
+          "otd": {
+            "mean": 0.4662561090550408,
+            "lo": 0.4343146278012848,
+            "hi": 0.49819759030879673
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.4662561090550408,
+            "shipped": 478.34375,
+            "late": 273,
+            "unfinished": 37.15625,
+            "mean_lead": 65.97491357533715,
+            "p90_lead": 105.7796875,
+            "util_pick": 0.806337890625,
+            "util_lifts": 0.4968923611111111,
+            "util_pack": 0.8881325954861111,
+            "avg_ground_q": 15.487085503472223,
+            "avg_high_q": 0.19100694444444444,
+            "avg_pack_q": 3.5043272569444444,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 248.5,
+            "missed_pack": 24.5
+          },
+          "otd": {
+            "mean": 0.4662561090550408,
+            "lo": 0.4343146278012848,
+            "hi": 0.49819759030879673
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.4662561090550408,
+            "shipped": 478.34375,
+            "late": 273,
+            "unfinished": 37.15625,
+            "mean_lead": 65.97491357533715,
+            "p90_lead": 105.7796875,
+            "util_pick": 0.806337890625,
+            "util_lifts": 0.4968923611111111,
+            "util_pack": 0.8881325954861111,
+            "avg_ground_q": 15.487085503472223,
+            "avg_high_q": 0.19100694444444444,
+            "avg_pack_q": 3.5043272569444444,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 248.5,
+            "missed_pack": 24.5
+          },
+          "otd": {
+            "mean": 0.4662561090550408,
+            "lo": 0.4343146278012848,
+            "hi": 0.49819759030879673
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.4411834514222022,
+            "shipped": 490.03125,
+            "late": 285.5,
+            "unfinished": 25.46875,
+            "mean_lead": 64.43160709492373,
+            "p90_lead": 108.67604166666666,
+            "util_pick": 0.8932765480324074,
+            "util_lifts": 0.57447265625,
+            "util_pack": 0.9087543402777778,
+            "avg_ground_q": 8.729058159722221,
+            "avg_high_q": 4.657014973958334,
+            "avg_pack_q": 18.078213975694446,
+            "switches": 25.21875,
+            "transfer_min": 75.65625,
+            "missed_intake": 0,
+            "missed_pick": 147.78125,
+            "missed_pack": 137.71875
+          },
+          "otd": {
+            "mean": 0.4411834514222022,
+            "lo": 0.3954514579721536,
+            "hi": 0.48691544487225086
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": -0.025072657632838564,
+            "lo": -0.051612753046403254,
+            "hi": 0.0014674377807261246
+          },
+          "vs_one": {
+            "mean": -0.025072657632838564,
+            "lo": -0.051612753046403254,
+            "hi": 0.0014674377807261246
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.4728707969430575,
+            "shipped": 490.78125,
+            "late": 269.40625,
+            "unfinished": 24.71875,
+            "mean_lead": 64.05079853304787,
+            "p90_lead": 108.790625,
+            "util_pick": 0.864125072337963,
+            "util_lifts": 0.5302907986111111,
+            "util_pack": 0.9101882595486112,
+            "avg_ground_q": 7.190473090277778,
+            "avg_high_q": 3.736103515625,
+            "avg_pack_q": 21.305091145833334,
+            "switches": 10.75,
+            "transfer_min": 32.25,
+            "missed_intake": 0,
+            "missed_pick": 121.09375,
+            "missed_pack": 148.3125
+          },
+          "otd": {
+            "mean": 0.4728707969430575,
+            "lo": 0.4226897732216931,
+            "hi": 0.5230518206644219
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.00661468788801672,
+            "lo": -0.023813865930710682,
+            "hi": 0.037043241706744126
+          },
+          "vs_one": {
+            "mean": 0.00661468788801672,
+            "lo": -0.023813865930710682,
+            "hi": 0.037043241706744126
+          }
+        }
+      }
+    },
+    {
+      "preset": "ground",
+      "variant": "worker",
+      "staff": {
+        "pickers": 4,
+        "lifts": 1,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 3,
+        "high": 1
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.6171756218699525,
+            "shipped": 502.84375,
+            "late": 197.6875,
+            "unfinished": 12.65625,
+            "mean_lead": 55.4424333362404,
+            "p90_lead": 98.32916666666667,
+            "util_pick": 0.6312969292534722,
+            "util_lifts": 0.4968923611111111,
+            "util_pack": 0.9322922092013889,
+            "avg_ground_q": 1.3721343315972223,
+            "avg_high_q": 0.19100694444444444,
+            "avg_pack_q": 41.667666015625,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 1.5,
+            "missed_pack": 196.1875
+          },
+          "otd": {
+            "mean": 0.6171756218699525,
+            "lo": 0.5451374486593047,
+            "hi": 0.6892137950806002
+          },
+          "vs_base": {
+            "mean": 0.1509195128149117,
+            "lo": 0.10219010214527352,
+            "hi": 0.19964892348454988
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.6171756218699525,
+            "shipped": 502.84375,
+            "late": 197.6875,
+            "unfinished": 12.65625,
+            "mean_lead": 55.4424333362404,
+            "p90_lead": 98.32916666666667,
+            "util_pick": 0.6312969292534722,
+            "util_lifts": 0.4968923611111111,
+            "util_pack": 0.9322922092013889,
+            "avg_ground_q": 1.3721343315972223,
+            "avg_high_q": 0.19100694444444444,
+            "avg_pack_q": 41.667666015625,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 1.5,
+            "missed_pack": 196.1875
+          },
+          "otd": {
+            "mean": 0.6171756218699525,
+            "lo": 0.5451374486593047,
+            "hi": 0.6892137950806002
+          },
+          "vs_base": {
+            "mean": 0.1509195128149117,
+            "lo": 0.10219010214527352,
+            "hi": 0.19964892348454988
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.6171756218699525,
+            "shipped": 502.84375,
+            "late": 197.6875,
+            "unfinished": 12.65625,
+            "mean_lead": 55.4424333362404,
+            "p90_lead": 98.32916666666667,
+            "util_pick": 0.6312969292534722,
+            "util_lifts": 0.4968923611111111,
+            "util_pack": 0.9322922092013889,
+            "avg_ground_q": 1.3721343315972223,
+            "avg_high_q": 0.19100694444444444,
+            "avg_pack_q": 41.667666015625,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 1.5,
+            "missed_pack": 196.1875
+          },
+          "otd": {
+            "mean": 0.6171756218699525,
+            "lo": 0.5451374486593047,
+            "hi": 0.6892137950806002
+          },
+          "vs_base": {
+            "mean": 0.1509195128149117,
+            "lo": 0.10219010214527352,
+            "hi": 0.19964892348454988
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.6164366519955878,
+            "shipped": 502.75,
+            "late": 198.0625,
+            "unfinished": 12.75,
+            "mean_lead": 55.48582068612072,
+            "p90_lead": 98.37760416666667,
+            "util_pick": 0.6507305230034722,
+            "util_lifts": 0.5357595486111111,
+            "util_pack": 0.9321809895833333,
+            "avg_ground_q": 1.0312847222222221,
+            "avg_high_q": 0.5328537326388889,
+            "avg_pack_q": 42.388179253472224,
+            "switches": 12.4375,
+            "transfer_min": 37.3125,
+            "missed_intake": 0,
+            "missed_pick": 0.96875,
+            "missed_pack": 197.09375
+          },
+          "otd": {
+            "mean": 0.6164366519955878,
+            "lo": 0.5445419030764421,
+            "hi": 0.6883314009147335
+          },
+          "vs_base": {
+            "mean": 0.17525320057338561,
+            "lo": 0.11698125151780078,
+            "hi": 0.23352514962897045
+          },
+          "vs_fixed": {
+            "mean": -0.0007389698743646526,
+            "lo": -0.0020449872883588124,
+            "hi": 0.0005670475396295069
+          },
+          "vs_one": {
+            "mean": -0.0007389698743646526,
+            "lo": -0.0020449872883588124,
+            "hi": 0.0005670475396295069
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.6096992384792526,
+            "shipped": 502.59375,
+            "late": 201.4375,
+            "unfinished": 12.90625,
+            "mean_lead": 55.68272574086892,
+            "p90_lead": 98.61979166666667,
+            "util_pick": 0.6478008355034722,
+            "util_lifts": 0.5299001736111111,
+            "util_pack": 0.9318234592013889,
+            "avg_ground_q": 0.8871202256944445,
+            "avg_high_q": 0.7310015190972222,
+            "avg_pack_q": 41.685963541666666,
+            "switches": 10.5625,
+            "transfer_min": 31.6875,
+            "missed_intake": 0,
+            "missed_pick": 3.125,
+            "missed_pack": 198.3125
+          },
+          "otd": {
+            "mean": 0.6096992384792526,
+            "lo": 0.5390815104287969,
+            "hi": 0.6803169665297082
+          },
+          "vs_base": {
+            "mean": 0.13682844153619508,
+            "lo": 0.08791733829596762,
+            "hi": 0.18573954477642254
+          },
+          "vs_fixed": {
+            "mean": -0.007476383390699896,
+            "lo": -0.01746697970995198,
+            "hi": 0.0025142129285521866
+          },
+          "vs_one": {
+            "mean": -0.007476383390699896,
+            "lo": -0.01746697970995198,
+            "hi": 0.0025142129285521866
+          }
+        }
+      }
+    },
+    {
+      "preset": "ground",
+      "variant": "lift",
+      "staff": {
+        "pickers": 3,
+        "lifts": 2,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 1
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.4662561090550408,
+            "shipped": 478.34375,
+            "late": 273,
+            "unfinished": 37.15625,
+            "mean_lead": 65.97491357533715,
+            "p90_lead": 105.7796875,
+            "util_pick": 0.806337890625,
+            "util_lifts": 0.24844618055555556,
+            "util_pack": 0.8881325954861111,
+            "avg_ground_q": 15.487085503472223,
+            "avg_high_q": 0.19100694444444444,
+            "avg_pack_q": 3.5043272569444444,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 248.5,
+            "missed_pack": 24.5
+          },
+          "otd": {
+            "mean": 0.4662561090550408,
+            "lo": 0.4343146278012848,
+            "hi": 0.49819759030879673
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.46588701456685183,
+            "shipped": 478.28125,
+            "late": 273.1875,
+            "unfinished": 37.21875,
+            "mean_lead": 66.00722557729956,
+            "p90_lead": 105.82239583333333,
+            "util_pick": 0.8064029947916667,
+            "util_lifts": 0.24854383680555556,
+            "util_pack": 0.8880349392361111,
+            "avg_ground_q": 15.499310980902777,
+            "avg_high_q": 0.19092664930555556,
+            "avg_pack_q": 3.5005479600694445,
+            "switches": 0.0625,
+            "transfer_min": 0.1875,
+            "missed_intake": 0,
+            "missed_pick": 248.8125,
+            "missed_pack": 24.375
+          },
+          "otd": {
+            "mean": 0.46588701456685183,
+            "lo": 0.4339737346253043,
+            "hi": 0.49780029450839935
+          },
+          "vs_base": {
+            "mean": -0.00036909448818897746,
+            "lo": -0.0011218676598411972,
+            "hi": 0.0003836786834632424
+          },
+          "vs_fixed": {
+            "mean": -0.00036909448818897746,
+            "lo": -0.0011218676598411972,
+            "hi": 0.0003836786834632424
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.46588701456685183,
+            "shipped": 478.28125,
+            "late": 273.1875,
+            "unfinished": 37.21875,
+            "mean_lead": 66.00722557729956,
+            "p90_lead": 105.82239583333333,
+            "util_pick": 0.8064029947916667,
+            "util_lifts": 0.24854383680555556,
+            "util_pack": 0.8880349392361111,
+            "avg_ground_q": 15.499310980902777,
+            "avg_high_q": 0.19092664930555556,
+            "avg_pack_q": 3.5005479600694445,
+            "switches": 0.0625,
+            "transfer_min": 0.1875,
+            "missed_intake": 0,
+            "missed_pick": 248.8125,
+            "missed_pack": 24.375
+          },
+          "otd": {
+            "mean": 0.46588701456685183,
+            "lo": 0.4339737346253043,
+            "hi": 0.49780029450839935
+          },
+          "vs_base": {
+            "mean": -0.00036909448818897746,
+            "lo": -0.0011218676598411972,
+            "hi": 0.0003836786834632424
+          },
+          "vs_fixed": {
+            "mean": -0.00036909448818897746,
+            "lo": -0.0011218676598411972,
+            "hi": 0.0003836786834632424
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.44004794929255425,
+            "shipped": 490.03125,
+            "late": 286.0625,
+            "unfinished": 25.46875,
+            "mean_lead": 64.49724523905995,
+            "p90_lead": 108.75677083333333,
+            "util_pick": 0.8947088396990741,
+            "util_lifts": 0.288505859375,
+            "util_pack": 0.9087982855902778,
+            "avg_ground_q": 8.759583333333333,
+            "avg_high_q": 4.690308159722222,
+            "avg_pack_q": 17.940492621527778,
+            "switches": 25.90625,
+            "transfer_min": 77.71875,
+            "missed_intake": 0,
+            "missed_pick": 148.75,
+            "missed_pack": 137.3125
+          },
+          "otd": {
+            "mean": 0.44004794929255425,
+            "lo": 0.3940110859587952,
+            "hi": 0.4860848126263133
+          },
+          "vs_base": {
+            "mean": -0.0011355021296479643,
+            "lo": -0.004728580485627035,
+            "hi": 0.002457576226331106
+          },
+          "vs_fixed": {
+            "mean": -0.02620815976248653,
+            "lo": -0.05333566326057882,
+            "hi": 0.0009193437356057599
+          },
+          "vs_one": {
+            "mean": -0.02583906527429755,
+            "lo": -0.05286294088696264,
+            "hi": 0.0011848103383675333
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.4622616342700308,
+            "shipped": 480.8125,
+            "late": 274.96875,
+            "unfinished": 34.6875,
+            "mean_lead": 67.28652220410947,
+            "p90_lead": 115.80364583333333,
+            "util_pick": 0.8813986545138889,
+            "util_lifts": 0.27845811631944445,
+            "util_pack": 0.8918939887152778,
+            "avg_ground_q": 8.115870225694444,
+            "avg_high_q": 4.127114800347222,
+            "avg_pack_q": 21.103829210069446,
+            "switches": 19.0625,
+            "transfer_min": 57.1875,
+            "missed_intake": 0,
+            "missed_pick": 145.84375,
+            "missed_pack": 129.125
+          },
+          "otd": {
+            "mean": 0.4622616342700308,
+            "lo": 0.41558069154476485,
+            "hi": 0.5089425769952968
+          },
+          "vs_base": {
+            "mean": -0.01060916267302671,
+            "lo": -0.03256222129645009,
+            "hi": 0.011343895950396666
+          },
+          "vs_fixed": {
+            "mean": -0.003994474785009991,
+            "lo": -0.027802713109843884,
+            "hi": 0.0198137635398239
+          },
+          "vs_one": {
+            "mean": -0.003625380296821013,
+            "lo": -0.0274987826990097,
+            "hi": 0.020248022105367674
+          }
+        }
+      }
+    },
+    {
+      "preset": "ground",
+      "variant": "both",
+      "staff": {
+        "pickers": 4,
+        "lifts": 2,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 3,
+        "high": 1
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.6171756218699525,
+            "shipped": 502.84375,
+            "late": 197.6875,
+            "unfinished": 12.65625,
+            "mean_lead": 55.4424333362404,
+            "p90_lead": 98.32916666666667,
+            "util_pick": 0.6312969292534722,
+            "util_lifts": 0.24844618055555556,
+            "util_pack": 0.9322922092013889,
+            "avg_ground_q": 1.3721343315972223,
+            "avg_high_q": 0.19100694444444444,
+            "avg_pack_q": 41.667666015625,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 1.5,
+            "missed_pack": 196.1875
+          },
+          "otd": {
+            "mean": 0.6171756218699525,
+            "lo": 0.5451374486593047,
+            "hi": 0.6892137950806002
+          },
+          "vs_base": {
+            "mean": 0.1509195128149117,
+            "lo": 0.10219010214527352,
+            "hi": 0.19964892348454988
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.6171070268143938,
+            "shipped": 502.84375,
+            "late": 197.71875,
+            "unfinished": 12.65625,
+            "mean_lead": 55.44764759700991,
+            "p90_lead": 98.3296875,
+            "util_pick": 0.6342266167534722,
+            "util_lifts": 0.25157118055555555,
+            "util_pack": 0.9322938368055556,
+            "avg_ground_q": 1.4178266059027778,
+            "avg_high_q": 0.17257269965277777,
+            "avg_pack_q": 41.53420789930556,
+            "switches": 1.875,
+            "transfer_min": 5.625,
+            "missed_intake": 0,
+            "missed_pick": 1.5,
+            "missed_pack": 196.21875
+          },
+          "otd": {
+            "mean": 0.6171070268143938,
+            "lo": 0.5451124668986423,
+            "hi": 0.6891015867301452
+          },
+          "vs_base": {
+            "mean": 0.15085091775935294,
+            "lo": 0.10213946055287086,
+            "hi": 0.199562374965835
+          },
+          "vs_fixed": {
+            "mean": -6.85950555587584e-05,
+            "lo": -0.0002891364606843228,
+            "hi": 0.00015194634956680597
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.6173985380084236,
+            "shipped": 502.84375,
+            "late": 197.5625,
+            "unfinished": 12.65625,
+            "mean_lead": 55.41301471763248,
+            "p90_lead": 98.29114583333333,
+            "util_pick": 0.6341289605034722,
+            "util_lifts": 0.2514735243055556,
+            "util_pack": 0.9323746744791667,
+            "avg_ground_q": 1.4143001302083333,
+            "avg_high_q": 0.17448676215277778,
+            "avg_pack_q": 41.501653645833336,
+            "switches": 1.8125,
+            "transfer_min": 5.4375,
+            "missed_intake": 0,
+            "missed_pick": 1.5,
+            "missed_pack": 196.0625
+          },
+          "otd": {
+            "mean": 0.6173985380084236,
+            "lo": 0.5455108414593973,
+            "hi": 0.6892862345574499
+          },
+          "vs_base": {
+            "mean": 0.15114242895338278,
+            "lo": 0.10253360352068075,
+            "hi": 0.19975125438608482
+          },
+          "vs_fixed": {
+            "mean": 0.00022291613847109232,
+            "lo": -0.0005210168990573887,
+            "hi": 0.0009668491759995733
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.612759762351988,
+            "shipped": 502.65625,
+            "late": 199.9375,
+            "unfinished": 12.84375,
+            "mean_lead": 55.56769084388443,
+            "p90_lead": 98.47447916666667,
+            "util_pick": 0.6629375542534722,
+            "util_lifts": 0.28028211805555553,
+            "util_pack": 0.9320806206597222,
+            "avg_ground_q": 1.1340755208333333,
+            "avg_high_q": 0.5224175347222222,
+            "avg_pack_q": 42.118465711805555,
+            "switches": 20.25,
+            "transfer_min": 60.75,
+            "missed_intake": 0,
+            "missed_pick": 1.0625,
+            "missed_pack": 198.875
+          },
+          "otd": {
+            "mean": 0.612759762351988,
+            "lo": 0.5420030504163099,
+            "hi": 0.6835164742876662
+          },
+          "vs_base": {
+            "mean": 0.17157631092978587,
+            "lo": 0.11382173551237232,
+            "hi": 0.22933088634719942
+          },
+          "vs_fixed": {
+            "mean": -0.004415859517964412,
+            "lo": -0.009027483193038994,
+            "hi": 0.00019576415711016967
+          },
+          "vs_one": {
+            "mean": -0.004347264462405654,
+            "lo": -0.00897610778773858,
+            "hi": 0.00028157886292727325
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.6049032448413043,
+            "shipped": 502.625,
+            "late": 203.875,
+            "unfinished": 12.875,
+            "mean_lead": 55.66105794785666,
+            "p90_lead": 98.59114583333333,
+            "util_pick": 0.6661602105034722,
+            "util_lifts": 0.2834071180555556,
+            "util_pack": 0.9320149739583333,
+            "avg_ground_q": 1.0702745225694446,
+            "avg_high_q": 0.6404459635416667,
+            "avg_pack_q": 41.30799696180556,
+            "switches": 22.3125,
+            "transfer_min": 66.9375,
+            "missed_intake": 0,
+            "missed_pick": 3.3125,
+            "missed_pack": 200.5625
+          },
+          "otd": {
+            "mean": 0.6049032448413043,
+            "lo": 0.5353758810795328,
+            "hi": 0.6744306086030758
+          },
+          "vs_base": {
+            "mean": 0.13203244789824678,
+            "lo": 0.08396049686833337,
+            "hi": 0.1801043989281602
+          },
+          "vs_fixed": {
+            "mean": -0.012272377028648205,
+            "lo": -0.02319783342072857,
+            "hi": -0.001346920636567838
+          },
+          "vs_one": {
+            "mean": -0.012495293167119297,
+            "lo": -0.023402097147987917,
+            "hi": -0.0015884891862506766
+          }
+        }
+      }
+    },
+    {
+      "preset": "ground",
+      "variant": "packer",
+      "staff": {
+        "pickers": 3,
+        "lifts": 1,
+        "packers": 3
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 1
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.4883551987288794,
+            "shipped": 480.375,
+            "late": 261.84375,
+            "unfinished": 35.125,
+            "mean_lead": 63.99775276187798,
+            "p90_lead": 103.29479166666667,
+            "util_pick": 0.806337890625,
+            "util_lifts": 0.4968923611111111,
+            "util_pack": 0.5945927372685185,
+            "avg_ground_q": 15.487085503472223,
+            "avg_high_q": 0.19100694444444444,
+            "avg_pack_q": 1.3263563368055555,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 248.5,
+            "missed_pack": 13.34375
+          },
+          "otd": {
+            "mean": 0.4883551987288794,
+            "lo": 0.4541971020838719,
+            "hi": 0.5225132953738869
+          },
+          "vs_base": {
+            "mean": 0.022099089673838616,
+            "lo": 0.018463732016806293,
+            "hi": 0.02573444733087094
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.4883551987288794,
+            "shipped": 480.375,
+            "late": 261.84375,
+            "unfinished": 35.125,
+            "mean_lead": 63.99775276187798,
+            "p90_lead": 103.29479166666667,
+            "util_pick": 0.806337890625,
+            "util_lifts": 0.4968923611111111,
+            "util_pack": 0.5945927372685185,
+            "avg_ground_q": 15.487085503472223,
+            "avg_high_q": 0.19100694444444444,
+            "avg_pack_q": 1.3263563368055555,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 248.5,
+            "missed_pack": 13.34375
+          },
+          "otd": {
+            "mean": 0.4883551987288794,
+            "lo": 0.4541971020838719,
+            "hi": 0.5225132953738869
+          },
+          "vs_base": {
+            "mean": 0.022099089673838616,
+            "lo": 0.018463732016806293,
+            "hi": 0.02573444733087094
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.4883551987288794,
+            "shipped": 480.375,
+            "late": 261.84375,
+            "unfinished": 35.125,
+            "mean_lead": 63.99775276187798,
+            "p90_lead": 103.29479166666667,
+            "util_pick": 0.806337890625,
+            "util_lifts": 0.4968923611111111,
+            "util_pack": 0.5945927372685185,
+            "avg_ground_q": 15.487085503472223,
+            "avg_high_q": 0.19100694444444444,
+            "avg_pack_q": 1.3263563368055555,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 248.5,
+            "missed_pack": 13.34375
+          },
+          "otd": {
+            "mean": 0.4883551987288794,
+            "lo": 0.4541971020838719,
+            "hi": 0.5225132953738869
+          },
+          "vs_base": {
+            "mean": 0.022099089673838616,
+            "lo": 0.018463732016806293,
+            "hi": 0.02573444733087094
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.6698226245105868,
+            "shipped": 513.4375,
+            "late": 170.09375,
+            "unfinished": 2.0625,
+            "mean_lead": 51.77011675826785,
+            "p90_lead": 81.81614583333334,
+            "util_pick": 0.8932765480324074,
+            "util_lifts": 0.57447265625,
+            "util_pack": 0.6341167534722222,
+            "avg_ground_q": 8.729058159722221,
+            "avg_high_q": 4.657014973958334,
+            "avg_pack_q": 3.055431857638889,
+            "switches": 25.21875,
+            "transfer_min": 75.65625,
+            "missed_intake": 0,
+            "missed_pick": 147.78125,
+            "missed_pack": 22.3125
+          },
+          "otd": {
+            "mean": 0.6698226245105868,
+            "lo": 0.6146363337753566,
+            "hi": 0.725008915245817
+          },
+          "vs_base": {
+            "mean": 0.22863917308838463,
+            "lo": 0.1855957835383658,
+            "hi": 0.27168256263840346
+          },
+          "vs_fixed": {
+            "mean": 0.18146742578170744,
+            "lo": 0.1502831842303821,
+            "hi": 0.21265166733303278
+          },
+          "vs_one": {
+            "mean": 0.18146742578170744,
+            "lo": 0.1502831842303821,
+            "hi": 0.21265166733303278
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.7215292081271147,
+            "shipped": 512.09375,
+            "late": 143.9375,
+            "unfinished": 3.40625,
+            "mean_lead": 49.20129694509271,
+            "p90_lead": 83.60677083333333,
+            "util_pick": 0.8688606770833334,
+            "util_lifts": 0.5351226128472222,
+            "util_pack": 0.6327025462962963,
+            "avg_ground_q": 7.193325737847222,
+            "avg_high_q": 4.176243489583333,
+            "avg_pack_q": 3.8534342447916665,
+            "switches": 13.5,
+            "transfer_min": 40.5,
+            "missed_intake": 0,
+            "missed_pick": 119,
+            "missed_pack": 24.9375
+          },
+          "otd": {
+            "mean": 0.7215292081271147,
+            "lo": 0.6586089218855818,
+            "hi": 0.7844494943686476
+          },
+          "vs_base": {
+            "mean": 0.24865841118405724,
+            "lo": 0.1990806285724447,
+            "hi": 0.29823619379566974
+          },
+          "vs_fixed": {
+            "mean": 0.23317400939823535,
+            "lo": 0.1919526418075877,
+            "hi": 0.274395376988883
+          },
+          "vs_one": {
+            "mean": 0.23317400939823535,
+            "lo": 0.1919526418075877,
+            "hi": 0.274395376988883
+          }
+        }
+      }
+    },
+    {
+      "preset": "tier2",
+      "variant": "base",
+      "staff": {
+        "pickers": 3,
+        "lifts": 1,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 1
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.11174647469711489,
+            "shipped": 143.28125,
+            "late": 247.25,
+            "unfinished": 138.1875,
+            "mean_lead": 145.00634330340395,
+            "p90_lead": 262.90260416666666,
+            "util_pick": 0.36598054108796296,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.26655381944444445,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.6599717881944445,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 3.125
+          },
+          "otd": {
+            "mean": 0.11174647469711489,
+            "lo": 0.09992505852088333,
+            "hi": 0.12356789087334645
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.11174647469711489,
+            "shipped": 143.28125,
+            "late": 247.25,
+            "unfinished": 138.1875,
+            "mean_lead": 145.00634330340395,
+            "p90_lead": 262.90260416666666,
+            "util_pick": 0.36598054108796296,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.26655381944444445,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.6599717881944445,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 3.125
+          },
+          "otd": {
+            "mean": 0.11174647469711489,
+            "lo": 0.09992505852088333,
+            "hi": 0.12356789087334645
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.11174647469711489,
+            "shipped": 143.28125,
+            "late": 247.25,
+            "unfinished": 138.1875,
+            "mean_lead": 145.00634330340395,
+            "p90_lead": 262.90260416666666,
+            "util_pick": 0.36598054108796296,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.26655381944444445,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.6599717881944445,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 3.125
+          },
+          "otd": {
+            "mean": 0.11174647469711489,
+            "lo": 0.09992505852088333,
+            "hi": 0.12356789087334645
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.11174647469711489,
+            "shipped": 143.28125,
+            "late": 247.25,
+            "unfinished": 138.1875,
+            "mean_lead": 145.00634330340395,
+            "p90_lead": 262.90260416666666,
+            "util_pick": 0.36598054108796296,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.26655381944444445,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.6599717881944445,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 3.125
+          },
+          "otd": {
+            "mean": 0.11174647469711489,
+            "lo": 0.09992505852088333,
+            "hi": 0.12356789087334645
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.11174647469711489,
+            "shipped": 143.28125,
+            "late": 247.25,
+            "unfinished": 138.1875,
+            "mean_lead": 145.00634330340395,
+            "p90_lead": 262.90260416666666,
+            "util_pick": 0.36598054108796296,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.26655381944444445,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.6599717881944445,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 3.125
+          },
+          "otd": {
+            "mean": 0.11174647469711489,
+            "lo": 0.09992505852088333,
+            "hi": 0.12356789087334645
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "tier2",
+      "variant": "worker",
+      "staff": {
+        "pickers": 4,
+        "lifts": 1,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 3,
+        "high": 1
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.11174647469711489,
+            "shipped": 143.28125,
+            "late": 247.25,
+            "unfinished": 138.1875,
+            "mean_lead": 145.00634330340395,
+            "p90_lead": 262.90260416666666,
+            "util_pick": 0.2744854058159722,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.26655381944444445,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.6599717881944445,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 3.125
+          },
+          "otd": {
+            "mean": 0.11174647469711489,
+            "lo": 0.09992505852088333,
+            "hi": 0.12356789087334645
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.11174647469711489,
+            "shipped": 143.28125,
+            "late": 247.25,
+            "unfinished": 138.1875,
+            "mean_lead": 145.00634330340395,
+            "p90_lead": 262.90260416666666,
+            "util_pick": 0.2744854058159722,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.26655381944444445,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.6599717881944445,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 3.125
+          },
+          "otd": {
+            "mean": 0.11174647469711489,
+            "lo": 0.09992505852088333,
+            "hi": 0.12356789087334645
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.11174647469711489,
+            "shipped": 143.28125,
+            "late": 247.25,
+            "unfinished": 138.1875,
+            "mean_lead": 145.00634330340395,
+            "p90_lead": 262.90260416666666,
+            "util_pick": 0.2744854058159722,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.26655381944444445,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.6599717881944445,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 3.125
+          },
+          "otd": {
+            "mean": 0.11174647469711489,
+            "lo": 0.09992505852088333,
+            "hi": 0.12356789087334645
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.11174647469711489,
+            "shipped": 143.28125,
+            "late": 247.25,
+            "unfinished": 138.1875,
+            "mean_lead": 145.00634330340395,
+            "p90_lead": 262.90260416666666,
+            "util_pick": 0.2744854058159722,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.26655381944444445,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.6599717881944445,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 3.125
+          },
+          "otd": {
+            "mean": 0.11174647469711489,
+            "lo": 0.09992505852088333,
+            "hi": 0.12356789087334645
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.11174647469711489,
+            "shipped": 143.28125,
+            "late": 247.25,
+            "unfinished": 138.1875,
+            "mean_lead": 145.00634330340395,
+            "p90_lead": 262.90260416666666,
+            "util_pick": 0.2744854058159722,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.26655381944444445,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.6599717881944445,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 3.125
+          },
+          "otd": {
+            "mean": 0.11174647469711489,
+            "lo": 0.09992505852088333,
+            "hi": 0.12356789087334645
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "tier2",
+      "variant": "lift",
+      "staff": {
+        "pickers": 3,
+        "lifts": 2,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.5799370577776962,
+            "shipped": 273.65625,
+            "late": 118.96875,
+            "unfinished": 7.8125,
+            "mean_lead": 60.13544779973426,
+            "p90_lead": 90.87916666666666,
+            "util_pick": 0.648685619212963,
+            "util_lifts": 0.9115207248263889,
+            "util_pack": 0.5080268012152778,
+            "avg_ground_q": 0.0002170138888888889,
+            "avg_high_q": 6.633082682291667,
+            "avg_pack_q": 1.3097515190972222,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 109.25,
+            "missed_pack": 9.71875
+          },
+          "otd": {
+            "mean": 0.5799370577776962,
+            "lo": 0.5183485352197399,
+            "hi": 0.6415255803356525
+          },
+          "vs_base": {
+            "mean": 0.4681905830805813,
+            "lo": 0.4104332638896511,
+            "hi": 0.5259479022715114
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.5799370577776962,
+            "shipped": 273.65625,
+            "late": 118.96875,
+            "unfinished": 7.8125,
+            "mean_lead": 60.13544779973426,
+            "p90_lead": 90.87916666666666,
+            "util_pick": 0.648685619212963,
+            "util_lifts": 0.9115207248263889,
+            "util_pack": 0.5080268012152778,
+            "avg_ground_q": 0.0002170138888888889,
+            "avg_high_q": 6.633082682291667,
+            "avg_pack_q": 1.3097515190972222,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 109.25,
+            "missed_pack": 9.71875
+          },
+          "otd": {
+            "mean": 0.5799370577776962,
+            "lo": 0.5183485352197399,
+            "hi": 0.6415255803356525
+          },
+          "vs_base": {
+            "mean": 0.4681905830805813,
+            "lo": 0.4104332638896511,
+            "hi": 0.5259479022715114
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.5799370577776962,
+            "shipped": 273.65625,
+            "late": 118.96875,
+            "unfinished": 7.8125,
+            "mean_lead": 60.13544779973426,
+            "p90_lead": 90.87916666666666,
+            "util_pick": 0.648685619212963,
+            "util_lifts": 0.9115207248263889,
+            "util_pack": 0.5080268012152778,
+            "avg_ground_q": 0.0002170138888888889,
+            "avg_high_q": 6.633082682291667,
+            "avg_pack_q": 1.3097515190972222,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 109.25,
+            "missed_pack": 9.71875
+          },
+          "otd": {
+            "mean": 0.5799370577776962,
+            "lo": 0.5183485352197399,
+            "hi": 0.6415255803356525
+          },
+          "vs_base": {
+            "mean": 0.4681905830805813,
+            "lo": 0.4104332638896511,
+            "hi": 0.5259479022715114
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.5799370577776962,
+            "shipped": 273.65625,
+            "late": 118.96875,
+            "unfinished": 7.8125,
+            "mean_lead": 60.13544779973426,
+            "p90_lead": 90.87916666666666,
+            "util_pick": 0.648685619212963,
+            "util_lifts": 0.9115207248263889,
+            "util_pack": 0.5080268012152778,
+            "avg_ground_q": 0.0002170138888888889,
+            "avg_high_q": 6.633082682291667,
+            "avg_pack_q": 1.3097515190972222,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 109.25,
+            "missed_pack": 9.71875
+          },
+          "otd": {
+            "mean": 0.5799370577776962,
+            "lo": 0.5183485352197399,
+            "hi": 0.6415255803356525
+          },
+          "vs_base": {
+            "mean": 0.4681905830805813,
+            "lo": 0.4104332638896511,
+            "hi": 0.5259479022715114
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.5799370577776962,
+            "shipped": 273.65625,
+            "late": 118.96875,
+            "unfinished": 7.8125,
+            "mean_lead": 60.13544779973426,
+            "p90_lead": 90.87916666666666,
+            "util_pick": 0.648685619212963,
+            "util_lifts": 0.9115207248263889,
+            "util_pack": 0.5080268012152778,
+            "avg_ground_q": 0.0002170138888888889,
+            "avg_high_q": 6.633082682291667,
+            "avg_pack_q": 1.3097515190972222,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 109.25,
+            "missed_pack": 9.71875
+          },
+          "otd": {
+            "mean": 0.5799370577776962,
+            "lo": 0.5183485352197399,
+            "hi": 0.6415255803356525
+          },
+          "vs_base": {
+            "mean": 0.4681905830805813,
+            "lo": 0.4104332638896511,
+            "hi": 0.5259479022715114
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "tier2",
+      "variant": "both",
+      "staff": {
+        "pickers": 4,
+        "lifts": 2,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.5799370577776962,
+            "shipped": 273.65625,
+            "late": 118.96875,
+            "unfinished": 7.8125,
+            "mean_lead": 60.13544779973426,
+            "p90_lead": 90.87916666666666,
+            "util_pick": 0.4865142144097222,
+            "util_lifts": 0.9115207248263889,
+            "util_pack": 0.5080268012152778,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 6.633082682291667,
+            "avg_pack_q": 1.3097515190972222,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 109.25,
+            "missed_pack": 9.71875
+          },
+          "otd": {
+            "mean": 0.5799370577776962,
+            "lo": 0.5183485352197399,
+            "hi": 0.6415255803356525
+          },
+          "vs_base": {
+            "mean": 0.4681905830805813,
+            "lo": 0.4104332638896511,
+            "hi": 0.5259479022715114
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.5799370577776962,
+            "shipped": 273.65625,
+            "late": 118.96875,
+            "unfinished": 7.8125,
+            "mean_lead": 60.13544779973426,
+            "p90_lead": 90.87916666666666,
+            "util_pick": 0.4865142144097222,
+            "util_lifts": 0.9115207248263889,
+            "util_pack": 0.5080268012152778,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 6.633082682291667,
+            "avg_pack_q": 1.3097515190972222,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 109.25,
+            "missed_pack": 9.71875
+          },
+          "otd": {
+            "mean": 0.5799370577776962,
+            "lo": 0.5183485352197399,
+            "hi": 0.6415255803356525
+          },
+          "vs_base": {
+            "mean": 0.4681905830805813,
+            "lo": 0.4104332638896511,
+            "hi": 0.5259479022715114
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.5799370577776962,
+            "shipped": 273.65625,
+            "late": 118.96875,
+            "unfinished": 7.8125,
+            "mean_lead": 60.13544779973426,
+            "p90_lead": 90.87916666666666,
+            "util_pick": 0.4865142144097222,
+            "util_lifts": 0.9115207248263889,
+            "util_pack": 0.5080268012152778,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 6.633082682291667,
+            "avg_pack_q": 1.3097515190972222,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 109.25,
+            "missed_pack": 9.71875
+          },
+          "otd": {
+            "mean": 0.5799370577776962,
+            "lo": 0.5183485352197399,
+            "hi": 0.6415255803356525
+          },
+          "vs_base": {
+            "mean": 0.4681905830805813,
+            "lo": 0.4104332638896511,
+            "hi": 0.5259479022715114
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.5799370577776962,
+            "shipped": 273.65625,
+            "late": 118.96875,
+            "unfinished": 7.8125,
+            "mean_lead": 60.13544779973426,
+            "p90_lead": 90.87916666666666,
+            "util_pick": 0.4865142144097222,
+            "util_lifts": 0.9115207248263889,
+            "util_pack": 0.5080268012152778,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 6.633082682291667,
+            "avg_pack_q": 1.3097515190972222,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 109.25,
+            "missed_pack": 9.71875
+          },
+          "otd": {
+            "mean": 0.5799370577776962,
+            "lo": 0.5183485352197399,
+            "hi": 0.6415255803356525
+          },
+          "vs_base": {
+            "mean": 0.4681905830805813,
+            "lo": 0.4104332638896511,
+            "hi": 0.5259479022715114
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.5799370577776962,
+            "shipped": 273.65625,
+            "late": 118.96875,
+            "unfinished": 7.8125,
+            "mean_lead": 60.13544779973426,
+            "p90_lead": 90.87916666666666,
+            "util_pick": 0.4865142144097222,
+            "util_lifts": 0.9115207248263889,
+            "util_pack": 0.5080268012152778,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 6.633082682291667,
+            "avg_pack_q": 1.3097515190972222,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 109.25,
+            "missed_pack": 9.71875
+          },
+          "otd": {
+            "mean": 0.5799370577776962,
+            "lo": 0.5183485352197399,
+            "hi": 0.6415255803356525
+          },
+          "vs_base": {
+            "mean": 0.4681905830805813,
+            "lo": 0.4104332638896511,
+            "hi": 0.5259479022715114
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "tier2",
+      "variant": "packer",
+      "staff": {
+        "pickers": 3,
+        "lifts": 1,
+        "packers": 3
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 1
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.11494512312569452,
+            "shipped": 143.71875,
+            "late": 246.375,
+            "unfinished": 137.75,
+            "mean_lead": 144.4178830071908,
+            "p90_lead": 262.4234375,
+            "util_pick": 0.36598054108796296,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.17809932002314816,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.352177734375,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 2.25
+          },
+          "otd": {
+            "mean": 0.11494512312569452,
+            "lo": 0.1027945706015814,
+            "hi": 0.12709567564980764
+          },
+          "vs_base": {
+            "mean": 0.0031986484285796354,
+            "lo": 0.002206380154926129,
+            "hi": 0.004190916702233142
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.11494512312569452,
+            "shipped": 143.71875,
+            "late": 246.375,
+            "unfinished": 137.75,
+            "mean_lead": 144.4178830071908,
+            "p90_lead": 262.4234375,
+            "util_pick": 0.36598054108796296,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.17809932002314816,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.352177734375,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 2.25
+          },
+          "otd": {
+            "mean": 0.11494512312569452,
+            "lo": 0.1027945706015814,
+            "hi": 0.12709567564980764
+          },
+          "vs_base": {
+            "mean": 0.0031986484285796354,
+            "lo": 0.002206380154926129,
+            "hi": 0.004190916702233142
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.11494512312569452,
+            "shipped": 143.71875,
+            "late": 246.375,
+            "unfinished": 137.75,
+            "mean_lead": 144.4178830071908,
+            "p90_lead": 262.4234375,
+            "util_pick": 0.36598054108796296,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.17809932002314816,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.352177734375,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 2.25
+          },
+          "otd": {
+            "mean": 0.11494512312569452,
+            "lo": 0.1027945706015814,
+            "hi": 0.12709567564980764
+          },
+          "vs_base": {
+            "mean": 0.0031986484285796354,
+            "lo": 0.002206380154926129,
+            "hi": 0.004190916702233142
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.11494512312569452,
+            "shipped": 143.71875,
+            "late": 246.375,
+            "unfinished": 137.75,
+            "mean_lead": 144.4178830071908,
+            "p90_lead": 262.4234375,
+            "util_pick": 0.36598054108796296,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.17809932002314816,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.352177734375,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 2.25
+          },
+          "otd": {
+            "mean": 0.11494512312569452,
+            "lo": 0.1027945706015814,
+            "hi": 0.12709567564980764
+          },
+          "vs_base": {
+            "mean": 0.0031986484285796354,
+            "lo": 0.002206380154926129,
+            "hi": 0.004190916702233142
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.11494512312569452,
+            "shipped": 143.71875,
+            "late": 246.375,
+            "unfinished": 137.75,
+            "mean_lead": 144.4178830071908,
+            "p90_lead": 262.4234375,
+            "util_pick": 0.36598054108796296,
+            "util_lifts": 0.9749262152777778,
+            "util_pack": 0.17809932002314816,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 24.81999565972222,
+            "avg_pack_q": 0.352177734375,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 244.125,
+            "missed_pack": 2.25
+          },
+          "otd": {
+            "mean": 0.11494512312569452,
+            "lo": 0.1027945706015814,
+            "hi": 0.12709567564980764
+          },
+          "vs_base": {
+            "mean": 0.0031986484285796354,
+            "lo": 0.002206380154926129,
+            "hi": 0.004190916702233142
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "tier3",
+      "variant": "base",
+      "staff": {
+        "pickers": 3,
+        "lifts": 2,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "tier3",
+      "variant": "worker",
+      "staff": {
+        "pickers": 4,
+        "lifts": 2,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.5396424696180555,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.5396424696180555,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.5396424696180555,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.5396424696180555,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.5396424696180555,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.0,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "tier3",
+      "variant": "lift",
+      "staff": {
+        "pickers": 3,
+        "lifts": 3,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.6538888888888889,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.6538888888888889,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.1708391647574504,
+            "shipped": 274.25,
+            "late": 375.9375,
+            "unfinished": 183.90625,
+            "mean_lead": 127.50214135469645,
+            "p90_lead": 232.73697916666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.6538888888888889,
+            "util_pack": 0.5096793619791666,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 1.313849826388889,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 4.625
+          },
+          "otd": {
+            "mean": 0.1708391647574504,
+            "lo": 0.15813072635103315,
+            "hi": 0.18354760316386765
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.20389512950952635,
+            "shipped": 217.9375,
+            "late": 361.0625,
+            "unfinished": 240.21875,
+            "mean_lead": 109.47472302207515,
+            "p90_lead": 254.33177083333334,
+            "util_pick": 0.9721553096064814,
+            "util_lifts": 0.9404134114583333,
+            "util_pack": 0.4026681857638889,
+            "avg_ground_q": 17.771995442708334,
+            "avg_high_q": 17.268470052083334,
+            "avg_pack_q": 2.9365907118055556,
+            "switches": 7.25,
+            "transfer_min": 21.658333333333335,
+            "missed_intake": 0,
+            "missed_pick": 355.75,
+            "missed_pack": 5.3125
+          },
+          "otd": {
+            "mean": 0.20389512950952635,
+            "lo": 0.18805390701803776,
+            "hi": 0.21973635200101493
+          },
+          "vs_base": {
+            "mean": 0.033055964752075936,
+            "lo": 0.0212027350413131,
+            "hi": 0.044909194462838774
+          },
+          "vs_fixed": {
+            "mean": 0.033055964752075936,
+            "lo": 0.0212027350413131,
+            "hi": 0.044909194462838774
+          },
+          "vs_one": {
+            "mean": 0.033055964752075936,
+            "lo": 0.0212027350413131,
+            "hi": 0.044909194462838774
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.2614259652761985,
+            "shipped": 233.1875,
+            "late": 335.09375,
+            "unfinished": 224.96875,
+            "mean_lead": 72.08069376541275,
+            "p90_lead": 125.99010416666667,
+            "util_pick": 0.9718160445601852,
+            "util_lifts": 0.9485857928240741,
+            "util_pack": 0.43014051649305557,
+            "avg_ground_q": 14.09955078125,
+            "avg_high_q": 18.446046006944446,
+            "avg_pack_q": 1.5132063802083333,
+            "switches": 7.25,
+            "transfer_min": 21.75,
+            "missed_intake": 0,
+            "missed_pick": 329.125,
+            "missed_pack": 5.96875
+          },
+          "otd": {
+            "mean": 0.2614259652761985,
+            "lo": 0.24431882158989524,
+            "hi": 0.2785331089625018
+          },
+          "vs_base": {
+            "mean": 0.09058680051874811,
+            "lo": 0.07798558782592316,
+            "hi": 0.10318801321157306
+          },
+          "vs_fixed": {
+            "mean": 0.09058680051874811,
+            "lo": 0.07798558782592316,
+            "hi": 0.10318801321157306
+          },
+          "vs_one": {
+            "mean": 0.09058680051874811,
+            "lo": 0.07798558782592316,
+            "hi": 0.10318801321157306
+          }
+        }
+      }
+    },
+    {
+      "preset": "tier3",
+      "variant": "both",
+      "staff": {
+        "pickers": 4,
+        "lifts": 3,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 3
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.368660975271293,
+            "shipped": 402.59375,
+            "late": 286.59375,
+            "unfinished": 55.5625,
+            "mean_lead": 77.10238695508242,
+            "p90_lead": 121.95989583333333,
+            "util_pick": 0.7711257595486111,
+            "util_lifts": 0.962533275462963,
+            "util_pack": 0.74779296875,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 16.27178168402778,
+            "avg_pack_q": 2.446872829861111,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 272.0625,
+            "missed_pack": 14.53125
+          },
+          "otd": {
+            "mean": 0.368660975271293,
+            "lo": 0.3468040238601044,
+            "hi": 0.3905179266824816
+          },
+          "vs_base": {
+            "mean": 0.1978218105138426,
+            "lo": 0.17643334977034458,
+            "hi": 0.2192102712573406
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.368660975271293,
+            "shipped": 402.59375,
+            "late": 286.59375,
+            "unfinished": 55.5625,
+            "mean_lead": 77.10238695508242,
+            "p90_lead": 121.95989583333333,
+            "util_pick": 0.7711257595486111,
+            "util_lifts": 0.962533275462963,
+            "util_pack": 0.74779296875,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 16.27178168402778,
+            "avg_pack_q": 2.446872829861111,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 272.0625,
+            "missed_pack": 14.53125
+          },
+          "otd": {
+            "mean": 0.368660975271293,
+            "lo": 0.3468040238601044,
+            "hi": 0.3905179266824816
+          },
+          "vs_base": {
+            "mean": 0.1978218105138426,
+            "lo": 0.17643334977034458,
+            "hi": 0.2192102712573406
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.368660975271293,
+            "shipped": 402.59375,
+            "late": 286.59375,
+            "unfinished": 55.5625,
+            "mean_lead": 77.10238695508242,
+            "p90_lead": 121.95989583333333,
+            "util_pick": 0.7711257595486111,
+            "util_lifts": 0.962533275462963,
+            "util_pack": 0.74779296875,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 16.27178168402778,
+            "avg_pack_q": 2.446872829861111,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 272.0625,
+            "missed_pack": 14.53125
+          },
+          "otd": {
+            "mean": 0.368660975271293,
+            "lo": 0.3468040238601044,
+            "hi": 0.3905179266824816
+          },
+          "vs_base": {
+            "mean": 0.1978218105138426,
+            "lo": 0.17643334977034458,
+            "hi": 0.2192102712573406
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.368660975271293,
+            "shipped": 402.59375,
+            "late": 286.59375,
+            "unfinished": 55.5625,
+            "mean_lead": 77.10238695508242,
+            "p90_lead": 121.95989583333333,
+            "util_pick": 0.7711257595486111,
+            "util_lifts": 0.962533275462963,
+            "util_pack": 0.74779296875,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 16.27178168402778,
+            "avg_pack_q": 2.446872829861111,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 272.0625,
+            "missed_pack": 14.53125
+          },
+          "otd": {
+            "mean": 0.368660975271293,
+            "lo": 0.3468040238601044,
+            "hi": 0.3905179266824816
+          },
+          "vs_base": {
+            "mean": 0.1978218105138426,
+            "lo": 0.17643334977034458,
+            "hi": 0.2192102712573406
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.368660975271293,
+            "shipped": 402.59375,
+            "late": 286.59375,
+            "unfinished": 55.5625,
+            "mean_lead": 77.10238695508242,
+            "p90_lead": 121.95989583333333,
+            "util_pick": 0.7711257595486111,
+            "util_lifts": 0.962533275462963,
+            "util_pack": 0.74779296875,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 16.27178168402778,
+            "avg_pack_q": 2.446872829861111,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 272.0625,
+            "missed_pack": 14.53125
+          },
+          "otd": {
+            "mean": 0.368660975271293,
+            "lo": 0.3468040238601044,
+            "hi": 0.3905179266824816
+          },
+          "vs_base": {
+            "mean": 0.1978218105138426,
+            "lo": 0.17643334977034458,
+            "hi": 0.2192102712573406
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "tier3",
+      "variant": "packer",
+      "staff": {
+        "pickers": 3,
+        "lifts": 2,
+        "packers": 3
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.1732985536160597,
+            "shipped": 275.25,
+            "late": 374.8125,
+            "unfinished": 182.90625,
+            "mean_lead": 126.88943061562308,
+            "p90_lead": 232.26041666666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.3406958912037037,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 0.6941493055555555,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 3.5
+          },
+          "otd": {
+            "mean": 0.1732985536160597,
+            "lo": 0.16070470436919237,
+            "hi": 0.18589240286292702
+          },
+          "vs_base": {
+            "mean": 0.002459388858609278,
+            "lo": 0.0016656065724987327,
+            "hi": 0.003253171144719824
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.1732985536160597,
+            "shipped": 275.25,
+            "late": 374.8125,
+            "unfinished": 182.90625,
+            "mean_lead": 126.88943061562308,
+            "p90_lead": 232.26041666666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.3406958912037037,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 0.6941493055555555,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 3.5
+          },
+          "otd": {
+            "mean": 0.1732985536160597,
+            "lo": 0.16070470436919237,
+            "hi": 0.18589240286292702
+          },
+          "vs_base": {
+            "mean": 0.002459388858609278,
+            "lo": 0.0016656065724987327,
+            "hi": 0.003253171144719824
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.1732985536160597,
+            "shipped": 275.25,
+            "late": 374.8125,
+            "unfinished": 182.90625,
+            "mean_lead": 126.88943061562308,
+            "p90_lead": 232.26041666666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.3406958912037037,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 0.6941493055555555,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 3.5
+          },
+          "otd": {
+            "mean": 0.1732985536160597,
+            "lo": 0.16070470436919237,
+            "hi": 0.18589240286292702
+          },
+          "vs_base": {
+            "mean": 0.002459388858609278,
+            "lo": 0.0016656065724987327,
+            "hi": 0.003253171144719824
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.1732985536160597,
+            "shipped": 275.25,
+            "late": 374.8125,
+            "unfinished": 182.90625,
+            "mean_lead": 126.88943061562308,
+            "p90_lead": 232.26041666666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.3406958912037037,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 0.6941493055555555,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 3.5
+          },
+          "otd": {
+            "mean": 0.1732985536160597,
+            "lo": 0.16070470436919237,
+            "hi": 0.18589240286292702
+          },
+          "vs_base": {
+            "mean": 0.002459388858609278,
+            "lo": 0.0016656065724987327,
+            "hi": 0.003253171144719824
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.1732985536160597,
+            "shipped": 275.25,
+            "late": 374.8125,
+            "unfinished": 182.90625,
+            "mean_lead": 126.88943061562308,
+            "p90_lead": 232.26041666666666,
+            "util_pick": 0.719523292824074,
+            "util_lifts": 0.9808333333333333,
+            "util_pack": 0.3406958912037037,
+            "avg_ground_q": 0.003523220486111111,
+            "avg_high_q": 34.18944552951389,
+            "avg_pack_q": 0.6941493055555555,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 371.3125,
+            "missed_pack": 3.5
+          },
+          "otd": {
+            "mean": 0.1732985536160597,
+            "lo": 0.16070470436919237,
+            "hi": 0.18589240286292702
+          },
+          "vs_base": {
+            "mean": 0.002459388858609278,
+            "lo": 0.0016656065724987327,
+            "hi": 0.003253171144719824
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "shift",
+      "variant": "base",
+      "staff": {
+        "pickers": 3,
+        "lifts": 2,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.2564751019216108,
+            "shipped": 336.71875,
+            "late": 295.3125,
+            "unfinished": 64.40625,
+            "mean_lead": 111.20380222829449,
+            "p90_lead": 194.93125,
+            "util_pick": 0.7530750868055556,
+            "util_lifts": 0.6961024305555555,
+            "util_pack": 0.6256467013888889,
+            "avg_ground_q": 13.761564670138888,
+            "avg_high_q": 6.332915581597222,
+            "avg_pack_q": 7.0162565104166665,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 278.4375,
+            "missed_pack": 16.875
+          },
+          "otd": {
+            "mean": 0.2564751019216108,
+            "lo": 0.2416236001168915,
+            "hi": 0.27132660372633016
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.636075515224894,
+            "shipped": 356.96875,
+            "late": 144.84375,
+            "unfinished": 44.15625,
+            "mean_lead": 50.05062069478091,
+            "p90_lead": 98.3953125,
+            "util_pick": 0.7442144097222222,
+            "util_lifts": 0.6771500651041666,
+            "util_pack": 0.6632638888888889,
+            "avg_ground_q": 1.7631987847222221,
+            "avg_high_q": 7.405268012152778,
+            "avg_pack_q": 2.485763888888889,
+            "switches": 2,
+            "transfer_min": 6.0,
+            "missed_intake": 0,
+            "missed_pick": 133.34375,
+            "missed_pack": 11.5
+          },
+          "otd": {
+            "mean": 0.636075515224894,
+            "lo": 0.6110950586445689,
+            "hi": 0.6610559718052191
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.3796004133032832,
+            "lo": 0.3562704985111645,
+            "hi": 0.4029303280954019
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.6202451565574625,
+            "shipped": 352.4375,
+            "late": 151,
+            "unfinished": 48.6875,
+            "mean_lead": 51.193497697722634,
+            "p90_lead": 102.03958333333333,
+            "util_pick": 0.7330989583333334,
+            "util_lifts": 0.6604768880208334,
+            "util_pack": 0.6544607204861111,
+            "avg_ground_q": 1.5116829427083334,
+            "avg_high_q": 8.146518012152779,
+            "avg_pack_q": 2.3230457899305557,
+            "switches": 2,
+            "transfer_min": 6.0,
+            "missed_intake": 0,
+            "missed_pick": 141.25,
+            "missed_pack": 9.75
+          },
+          "otd": {
+            "mean": 0.6202451565574625,
+            "lo": 0.5958443688097239,
+            "hi": 0.6446459443052011
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.36377005463585166,
+            "lo": 0.3402137720936445,
+            "hi": 0.3873263371780588
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.6491773085574649,
+            "shipped": 357.3125,
+            "late": 139.59375,
+            "unfinished": 43.8125,
+            "mean_lead": 49.08607306418675,
+            "p90_lead": 98.64895833333334,
+            "util_pick": 0.7633893952546297,
+            "util_lifts": 0.6909711371527778,
+            "util_pack": 0.6639024522569444,
+            "avg_ground_q": 1.0893988715277778,
+            "avg_high_q": 7.842072482638889,
+            "avg_pack_q": 3.071242404513889,
+            "switches": 11.5625,
+            "transfer_min": 34.6875,
+            "missed_intake": 0,
+            "missed_pick": 129.34375,
+            "missed_pack": 10.25
+          },
+          "otd": {
+            "mean": 0.6491773085574649,
+            "lo": 0.6248659527948561,
+            "hi": 0.6734886643200737
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.39270220663585403,
+            "lo": 0.3694937388344606,
+            "hi": 0.41591067443724744
+          },
+          "vs_one": {
+            "mean": 0.013101793332570841,
+            "lo": 0.006684862521418563,
+            "hi": 0.019518724143723118
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.6352284142151325,
+            "shipped": 352.53125,
+            "late": 145,
+            "unfinished": 48.59375,
+            "mean_lead": 51.09157715093321,
+            "p90_lead": 101.80625,
+            "util_pick": 0.753744212962963,
+            "util_lifts": 0.6765033637152778,
+            "util_pack": 0.6550737847222222,
+            "avg_ground_q": 0.8409255642361111,
+            "avg_high_q": 8.504345703125,
+            "avg_pack_q": 3.502746310763889,
+            "switches": 11.5625,
+            "transfer_min": 34.6875,
+            "missed_intake": 0,
+            "missed_pick": 136.0625,
+            "missed_pack": 8.9375
+          },
+          "otd": {
+            "mean": 0.6352284142151325,
+            "lo": 0.6131868404640959,
+            "hi": 0.6572699879661692
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.37875331229352166,
+            "lo": 0.35744625664811486,
+            "hi": 0.40006036793892846
+          },
+          "vs_one": {
+            "mean": 0.014983257657669991,
+            "lo": 0.005426036868465661,
+            "hi": 0.02454047844687432
+          }
+        }
+      }
+    },
+    {
+      "preset": "shift",
+      "variant": "worker",
+      "staff": {
+        "pickers": 4,
+        "lifts": 2,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.6899647115474099,
+            "shipped": 363.53125,
+            "late": 123.34375,
+            "unfinished": 37.59375,
+            "mean_lead": 46.82712154329627,
+            "p90_lead": 92.03854166666667,
+            "util_pick": 0.5660744900173611,
+            "util_lifts": 0.6961024305555555,
+            "util_pack": 0.6749734157986111,
+            "avg_ground_q": 1.494658203125,
+            "avg_high_q": 6.332915581597222,
+            "avg_pack_q": 3.1116178385416666,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 111.1875,
+            "missed_pack": 12.15625
+          },
+          "otd": {
+            "mean": 0.6899647115474099,
+            "lo": 0.6672764168020663,
+            "hi": 0.7126530062927535
+          },
+          "vs_base": {
+            "mean": 0.4334896096257991,
+            "lo": 0.41284372876332676,
+            "hi": 0.4541354904882714
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.7101630179178844,
+            "shipped": 362.4375,
+            "late": 114.96875,
+            "unfinished": 38.6875,
+            "mean_lead": 44.70870396292876,
+            "p90_lead": 93.35729166666667,
+            "util_pick": 0.567451171875,
+            "util_lifts": 0.6948518880208333,
+            "util_pack": 0.6727913411458334,
+            "avg_ground_q": 0.1871017795138889,
+            "avg_high_q": 6.606187065972222,
+            "avg_pack_q": 5.281902126736111,
+            "switches": 2.5625,
+            "transfer_min": 7.6875,
+            "missed_intake": 0,
+            "missed_pick": 107.90625,
+            "missed_pack": 7.0625
+          },
+          "otd": {
+            "mean": 0.7101630179178844,
+            "lo": 0.6924157307662526,
+            "hi": 0.7279103050695162
+          },
+          "vs_base": {
+            "mean": 0.07408750269299039,
+            "lo": 0.0524415950384053,
+            "hi": 0.09573341034757547
+          },
+          "vs_fixed": {
+            "mean": 0.02019830637047449,
+            "lo": 0.0039394883324880975,
+            "hi": 0.036457124408460884
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.705677481364963,
+            "shipped": 361.65625,
+            "late": 116.75,
+            "unfinished": 39.46875,
+            "mean_lead": 44.84672941531092,
+            "p90_lead": 93.15416666666667,
+            "util_pick": 0.5665500217013889,
+            "util_lifts": 0.6930495876736111,
+            "util_pack": 0.6714040798611112,
+            "avg_ground_q": 0.18305230034722222,
+            "avg_high_q": 6.694607204861111,
+            "avg_pack_q": 5.231795789930556,
+            "switches": 2.5625,
+            "transfer_min": 7.6875,
+            "missed_intake": 0,
+            "missed_pick": 109.46875,
+            "missed_pack": 7.28125
+          },
+          "otd": {
+            "mean": 0.705677481364963,
+            "lo": 0.688427467659058,
+            "hi": 0.722927495070868
+          },
+          "vs_base": {
+            "mean": 0.08543232480750054,
+            "lo": 0.06650056935832922,
+            "hi": 0.10436408025667186
+          },
+          "vs_fixed": {
+            "mean": 0.015712769817553107,
+            "lo": 0.001206807000875382,
+            "hi": 0.030218732634230833
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.7100890277209131,
+            "shipped": 362.25,
+            "late": 115,
+            "unfinished": 38.875,
+            "mean_lead": 44.64166738233006,
+            "p90_lead": 92.78854166666667,
+            "util_pick": 0.5768077256944445,
+            "util_lifts": 0.7041899956597222,
+            "util_pack": 0.6725596788194445,
+            "avg_ground_q": 0.14656467013888888,
+            "avg_high_q": 6.652506510416667,
+            "avg_pack_q": 5.253857421875,
+            "switches": 8.5625,
+            "transfer_min": 25.6875,
+            "missed_intake": 0,
+            "missed_pick": 107.65625,
+            "missed_pack": 7.34375
+          },
+          "otd": {
+            "mean": 0.7100890277209131,
+            "lo": 0.6926416500320987,
+            "hi": 0.7275364054097275
+          },
+          "vs_base": {
+            "mean": 0.06091171916344819,
+            "lo": 0.04112133143255212,
+            "hi": 0.08070210689434426
+          },
+          "vs_fixed": {
+            "mean": 0.020124316173503125,
+            "lo": 0.00444856990590959,
+            "hi": 0.03580006244109666
+          },
+          "vs_one": {
+            "mean": -7.399019697136577e-05,
+            "lo": -0.002917601002133301,
+            "hi": 0.0027696206081905695
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.7060431547630913,
+            "shipped": 361.4375,
+            "late": 116.59375,
+            "unfinished": 39.6875,
+            "mean_lead": 44.863989118633455,
+            "p90_lead": 93.49166666666667,
+            "util_pick": 0.5764607747395833,
+            "util_lifts": 0.7028125,
+            "util_pack": 0.6712022569444445,
+            "avg_ground_q": 0.1347113715277778,
+            "avg_high_q": 6.762116970486111,
+            "avg_pack_q": 5.168221571180555,
+            "switches": 9,
+            "transfer_min": 27.0,
+            "missed_intake": 0,
+            "missed_pick": 109.8125,
+            "missed_pack": 6.78125
+          },
+          "otd": {
+            "mean": 0.7060431547630913,
+            "lo": 0.6877914376203277,
+            "hi": 0.724294871905855
+          },
+          "vs_base": {
+            "mean": 0.07081474054795886,
+            "lo": 0.05402802495526923,
+            "hi": 0.08760145614064849
+          },
+          "vs_fixed": {
+            "mean": 0.016078443215681408,
+            "lo": 0.0016071118549771495,
+            "hi": 0.030549774576385667
+          },
+          "vs_one": {
+            "mean": 0.00036567339812830155,
+            "lo": -0.004558368668917121,
+            "hi": 0.005289715465173724
+          }
+        }
+      }
+    },
+    {
+      "preset": "shift",
+      "variant": "lift",
+      "staff": {
+        "pickers": 3,
+        "lifts": 3,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.2564751019216108,
+            "shipped": 336.71875,
+            "late": 295.3125,
+            "unfinished": 64.40625,
+            "mean_lead": 111.20380222829449,
+            "p90_lead": 194.93125,
+            "util_pick": 0.7530750868055556,
+            "util_lifts": 0.464068287037037,
+            "util_pack": 0.6256467013888889,
+            "avg_ground_q": 13.761564670138888,
+            "avg_high_q": 6.332915581597222,
+            "avg_pack_q": 7.0162565104166665,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 278.4375,
+            "missed_pack": 16.875
+          },
+          "otd": {
+            "mean": 0.2564751019216108,
+            "lo": 0.2416236001168915,
+            "hi": 0.27132660372633016
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.636075515224894,
+            "shipped": 356.96875,
+            "late": 144.84375,
+            "unfinished": 44.15625,
+            "mean_lead": 50.05062069478091,
+            "p90_lead": 98.3953125,
+            "util_pick": 0.7442144097222222,
+            "util_lifts": 0.4514333767361111,
+            "util_pack": 0.6632638888888889,
+            "avg_ground_q": 1.7631987847222221,
+            "avg_high_q": 7.405268012152778,
+            "avg_pack_q": 2.485763888888889,
+            "switches": 2,
+            "transfer_min": 6.0,
+            "missed_intake": 0,
+            "missed_pick": 133.34375,
+            "missed_pack": 11.5
+          },
+          "otd": {
+            "mean": 0.636075515224894,
+            "lo": 0.6110950586445689,
+            "hi": 0.6610559718052191
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.3796004133032832,
+            "lo": 0.3562704985111645,
+            "hi": 0.4029303280954019
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.6202451565574625,
+            "shipped": 352.4375,
+            "late": 151,
+            "unfinished": 48.6875,
+            "mean_lead": 51.193497697722634,
+            "p90_lead": 102.03958333333333,
+            "util_pick": 0.7330989583333334,
+            "util_lifts": 0.44031792534722225,
+            "util_pack": 0.6544607204861111,
+            "avg_ground_q": 1.5116829427083334,
+            "avg_high_q": 8.146518012152779,
+            "avg_pack_q": 2.3230457899305557,
+            "switches": 2,
+            "transfer_min": 6.0,
+            "missed_intake": 0,
+            "missed_pick": 141.25,
+            "missed_pack": 9.75
+          },
+          "otd": {
+            "mean": 0.6202451565574625,
+            "lo": 0.5958443688097239,
+            "hi": 0.6446459443052011
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.36377005463585166,
+            "lo": 0.3402137720936445,
+            "hi": 0.3873263371780588
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.6630980444872121,
+            "shipped": 366.40625,
+            "late": 134.53125,
+            "unfinished": 34.71875,
+            "mean_lead": 56.44808764136421,
+            "p90_lead": 142.771875,
+            "util_pick": 0.865171802662037,
+            "util_lifts": 0.5526938657407408,
+            "util_pack": 0.6805392795138889,
+            "avg_ground_q": 4.452258029513889,
+            "avg_high_q": 3.473219401041667,
+            "avg_pack_q": 6.563382161458334,
+            "switches": 21.5,
+            "transfer_min": 64.4953125,
+            "missed_intake": 0,
+            "missed_pick": 113.03125,
+            "missed_pack": 21.5
+          },
+          "otd": {
+            "mean": 0.6630980444872121,
+            "lo": 0.6272200960741416,
+            "hi": 0.6989759929002826
+          },
+          "vs_base": {
+            "mean": 0.01392073592974721,
+            "lo": -0.008583380549555885,
+            "hi": 0.0364248524090503
+          },
+          "vs_fixed": {
+            "mean": 0.4066229425656012,
+            "lo": 0.37327359284459355,
+            "hi": 0.4399722922866089
+          },
+          "vs_one": {
+            "mean": 0.027022529262318053,
+            "lo": 0.005168525596310258,
+            "hi": 0.04887653292832585
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.7763853670360367,
+            "shipped": 375.625,
+            "late": 90.25,
+            "unfinished": 25.5,
+            "mean_lead": 43.83123798073777,
+            "p90_lead": 76.51927083333334,
+            "util_pick": 0.8652719907407408,
+            "util_lifts": 0.5531684027777778,
+            "util_pack": 0.6969422743055556,
+            "avg_ground_q": 2.784670138888889,
+            "avg_high_q": 3.916592881944444,
+            "avg_pack_q": 4.960615234375,
+            "switches": 21.28125,
+            "transfer_min": 63.84375,
+            "missed_intake": 0,
+            "missed_pick": 76.09375,
+            "missed_pack": 14.15625
+          },
+          "otd": {
+            "mean": 0.7763853670360367,
+            "lo": 0.7334272762199684,
+            "hi": 0.8193434578521049
+          },
+          "vs_base": {
+            "mean": 0.1411569528209042,
+            "lo": 0.11325771434076304,
+            "hi": 0.16905619130104538
+          },
+          "vs_fixed": {
+            "mean": 0.5199102651144258,
+            "lo": 0.4833300871494281,
+            "hi": 0.5564904430794236
+          },
+          "vs_one": {
+            "mean": 0.15614021047857418,
+            "lo": 0.12720223397304764,
+            "hi": 0.18507818698410072
+          }
+        }
+      }
+    },
+    {
+      "preset": "shift",
+      "variant": "both",
+      "staff": {
+        "pickers": 4,
+        "lifts": 3,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.6899647115474099,
+            "shipped": 363.53125,
+            "late": 123.34375,
+            "unfinished": 37.59375,
+            "mean_lead": 46.82712154329627,
+            "p90_lead": 92.03854166666667,
+            "util_pick": 0.5660744900173611,
+            "util_lifts": 0.464068287037037,
+            "util_pack": 0.6749734157986111,
+            "avg_ground_q": 1.494658203125,
+            "avg_high_q": 6.332915581597222,
+            "avg_pack_q": 3.1116178385416666,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 111.1875,
+            "missed_pack": 12.15625
+          },
+          "otd": {
+            "mean": 0.6899647115474099,
+            "lo": 0.6672764168020663,
+            "hi": 0.7126530062927535
+          },
+          "vs_base": {
+            "mean": 0.4334896096257991,
+            "lo": 0.41284372876332676,
+            "hi": 0.4541354904882714
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.7101630179178844,
+            "shipped": 362.4375,
+            "late": 114.96875,
+            "unfinished": 38.6875,
+            "mean_lead": 44.70870396292876,
+            "p90_lead": 93.35729166666667,
+            "util_pick": 0.567451171875,
+            "util_lifts": 0.4632345920138889,
+            "util_pack": 0.6727913411458334,
+            "avg_ground_q": 0.1871017795138889,
+            "avg_high_q": 6.606187065972222,
+            "avg_pack_q": 5.281902126736111,
+            "switches": 2.5625,
+            "transfer_min": 7.6875,
+            "missed_intake": 0,
+            "missed_pick": 107.90625,
+            "missed_pack": 7.0625
+          },
+          "otd": {
+            "mean": 0.7101630179178844,
+            "lo": 0.6924157307662526,
+            "hi": 0.7279103050695162
+          },
+          "vs_base": {
+            "mean": 0.07408750269299039,
+            "lo": 0.0524415950384053,
+            "hi": 0.09573341034757547
+          },
+          "vs_fixed": {
+            "mean": 0.02019830637047449,
+            "lo": 0.0039394883324880975,
+            "hi": 0.036457124408460884
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.705677481364963,
+            "shipped": 361.65625,
+            "late": 116.75,
+            "unfinished": 39.46875,
+            "mean_lead": 44.84672941531092,
+            "p90_lead": 93.15416666666667,
+            "util_pick": 0.5665500217013889,
+            "util_lifts": 0.46203305844907405,
+            "util_pack": 0.6714040798611112,
+            "avg_ground_q": 0.18305230034722222,
+            "avg_high_q": 6.694607204861111,
+            "avg_pack_q": 5.231795789930556,
+            "switches": 2.5625,
+            "transfer_min": 7.6875,
+            "missed_intake": 0,
+            "missed_pick": 109.46875,
+            "missed_pack": 7.28125
+          },
+          "otd": {
+            "mean": 0.705677481364963,
+            "lo": 0.688427467659058,
+            "hi": 0.722927495070868
+          },
+          "vs_base": {
+            "mean": 0.08543232480750054,
+            "lo": 0.06650056935832922,
+            "hi": 0.10436408025667186
+          },
+          "vs_fixed": {
+            "mean": 0.015712769817553107,
+            "lo": 0.001206807000875382,
+            "hi": 0.030218732634230833
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.9698115037301419,
+            "shipped": 401.09375,
+            "late": 12.3125,
+            "unfinished": 0.03125,
+            "mean_lead": 30.478748931981052,
+            "p90_lead": 51.174479166666664,
+            "util_pick": 0.6323673502604167,
+            "util_lifts": 0.5434743923611111,
+            "util_pack": 0.7431174045138889,
+            "avg_ground_q": 0.1608930121527778,
+            "avg_high_q": 1.3511707899305556,
+            "avg_pack_q": 6.45576171875,
+            "switches": 9.625,
+            "transfer_min": 28.875,
+            "missed_intake": 0,
+            "missed_pick": 9.25,
+            "missed_pack": 3.0625
+          },
+          "otd": {
+            "mean": 0.9698115037301419,
+            "lo": 0.9585356742751354,
+            "hi": 0.9810873331851484
+          },
+          "vs_base": {
+            "mean": 0.320634195172677,
+            "lo": 0.2988943021276721,
+            "hi": 0.3423740882176819
+          },
+          "vs_fixed": {
+            "mean": 0.27984679218273195,
+            "lo": 0.26022203037370717,
+            "hi": 0.29947155399175673
+          },
+          "vs_one": {
+            "mean": 0.2596484858122574,
+            "lo": 0.24283797310106978,
+            "hi": 0.276458998523445
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.9683291041678094,
+            "shipped": 401.09375,
+            "late": 12.90625,
+            "unfinished": 0.03125,
+            "mean_lead": 30.581084697641025,
+            "p90_lead": 51.116145833333334,
+            "util_pick": 0.6332462565104167,
+            "util_lifts": 0.5440603298611111,
+            "util_pack": 0.7431174045138889,
+            "avg_ground_q": 0.14041558159722223,
+            "avg_high_q": 1.4148502604166666,
+            "avg_pack_q": 6.318701171875,
+            "switches": 10.1875,
+            "transfer_min": 30.5625,
+            "missed_intake": 0,
+            "missed_pick": 9.84375,
+            "missed_pack": 3.0625
+          },
+          "otd": {
+            "mean": 0.9683291041678094,
+            "lo": 0.956670962271164,
+            "hi": 0.9799872460644548
+          },
+          "vs_base": {
+            "mean": 0.33310068995267683,
+            "lo": 0.31374789369070366,
+            "hi": 0.35245348621465
+          },
+          "vs_fixed": {
+            "mean": 0.2783643926203994,
+            "lo": 0.2600403981074668,
+            "hi": 0.296688387133332
+          },
+          "vs_one": {
+            "mean": 0.2626516228028463,
+            "lo": 0.24643398275758246,
+            "hi": 0.27886926284811014
+          }
+        }
+      }
+    },
+    {
+      "preset": "shift",
+      "variant": "packer",
+      "staff": {
+        "pickers": 3,
+        "lifts": 2,
+        "packers": 3
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.2714760498261466,
+            "shipped": 351.46875,
+            "late": 289.5625,
+            "unfinished": 49.65625,
+            "mean_lead": 107.2491785918135,
+            "p90_lead": 189.83229166666666,
+            "util_pick": 0.7530750868055556,
+            "util_lifts": 0.6961024305555555,
+            "util_pack": 0.4352879050925926,
+            "avg_ground_q": 13.761564670138888,
+            "avg_high_q": 6.332915581597222,
+            "avg_pack_q": 2.895413411458333,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 278.4375,
+            "missed_pack": 11.125
+          },
+          "otd": {
+            "mean": 0.2714760498261466,
+            "lo": 0.2537557494857749,
+            "hi": 0.2891963501665183
+          },
+          "vs_base": {
+            "mean": 0.015000947904535758,
+            "lo": 0.009171224725435728,
+            "hi": 0.020830671083635788
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.644949286133117,
+            "shipped": 357.65625,
+            "late": 141.28125,
+            "unfinished": 43.46875,
+            "mean_lead": 48.29753422575877,
+            "p90_lead": 97.2953125,
+            "util_pick": 0.7442144097222222,
+            "util_lifts": 0.6771500651041666,
+            "util_pack": 0.4430750868055556,
+            "avg_ground_q": 1.7631987847222221,
+            "avg_high_q": 7.405268012152778,
+            "avg_pack_q": 1.0607877604166667,
+            "switches": 2,
+            "transfer_min": 6.0,
+            "missed_intake": 0,
+            "missed_pick": 133.34375,
+            "missed_pack": 7.9375
+          },
+          "otd": {
+            "mean": 0.644949286133117,
+            "lo": 0.6211953138821018,
+            "hi": 0.6687032583841321
+          },
+          "vs_base": {
+            "mean": 0.00887377090822296,
+            "lo": 0.006513905534422455,
+            "hi": 0.011233636282023465
+          },
+          "vs_fixed": {
+            "mean": 0.3734732363069704,
+            "lo": 0.35109613766687586,
+            "hi": 0.3958503349470649
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.6275763434631628,
+            "shipped": 352.96875,
+            "late": 148.0625,
+            "unfinished": 48.15625,
+            "mean_lead": 49.46443431185802,
+            "p90_lead": 101.08802083333333,
+            "util_pick": 0.7332458043981481,
+            "util_lifts": 0.6606971571180555,
+            "util_pack": 0.4370746527777778,
+            "avg_ground_q": 1.5127712673611111,
+            "avg_high_q": 8.137958984375,
+            "avg_pack_q": 0.9904676649305556,
+            "switches": 2,
+            "transfer_min": 6.0,
+            "missed_intake": 0,
+            "missed_pick": 141.03125,
+            "missed_pack": 7.03125
+          },
+          "otd": {
+            "mean": 0.6275763434631628,
+            "lo": 0.6046473249623749,
+            "hi": 0.6505053619639507
+          },
+          "vs_base": {
+            "mean": 0.007331186905700312,
+            "lo": 0.0051565268854834485,
+            "hi": 0.009505846925917175
+          },
+          "vs_fixed": {
+            "mean": 0.35610029363701623,
+            "lo": 0.3331735555057048,
+            "hi": 0.37902703176832764
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.658955903534381,
+            "shipped": 358.375,
+            "late": 135.65625,
+            "unfinished": 42.75,
+            "mean_lead": 46.743446204749205,
+            "p90_lead": 98.06197916666666,
+            "util_pick": 0.7633893952546297,
+            "util_lifts": 0.6909711371527778,
+            "util_pack": 0.44378833912037036,
+            "avg_ground_q": 1.0893988715277778,
+            "avg_high_q": 7.842072482638889,
+            "avg_pack_q": 1.1509928385416666,
+            "switches": 11.5625,
+            "transfer_min": 34.6875,
+            "missed_intake": 0,
+            "missed_pick": 129.34375,
+            "missed_pack": 6.3125
+          },
+          "otd": {
+            "mean": 0.658955903534381,
+            "lo": 0.6363571783628067,
+            "hi": 0.6815546287059554
+          },
+          "vs_base": {
+            "mean": 0.009778594976916152,
+            "lo": 0.006182197572881107,
+            "hi": 0.013374992380951196
+          },
+          "vs_fixed": {
+            "mean": 0.3874798537082344,
+            "lo": 0.36520402363162224,
+            "hi": 0.40975568378484656
+          },
+          "vs_one": {
+            "mean": 0.014006617401264033,
+            "lo": 0.007805967674712053,
+            "hi": 0.020207267127816012
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.6391622195168019,
+            "shipped": 353.15625,
+            "late": 143.4375,
+            "unfinished": 47.96875,
+            "mean_lead": 48.389486298182966,
+            "p90_lead": 101.5765625,
+            "util_pick": 0.7525853587962963,
+            "util_lifts": 0.6748627387152778,
+            "util_pack": 0.43744032118055554,
+            "avg_ground_q": 0.8212174479166666,
+            "avg_high_q": 8.580263671875,
+            "avg_pack_q": 1.1901085069444444,
+            "switches": 11.5,
+            "transfer_min": 34.5,
+            "missed_intake": 0,
+            "missed_pick": 137.21875,
+            "missed_pack": 6.21875
+          },
+          "otd": {
+            "mean": 0.6391622195168019,
+            "lo": 0.6169622900280379,
+            "hi": 0.6613621490055658
+          },
+          "vs_base": {
+            "mean": 0.003933805301669329,
+            "lo": -0.0010855248237571407,
+            "hi": 0.008953135427095797
+          },
+          "vs_fixed": {
+            "mean": 0.3676861696906552,
+            "lo": 0.34514283624916337,
+            "hi": 0.39022950313214705
+          },
+          "vs_one": {
+            "mean": 0.011585876053639008,
+            "lo": 0.00261256644316518,
+            "hi": 0.020559185664112835
+          }
+        }
+      }
+    },
+    {
+      "preset": "packing",
+      "variant": "base",
+      "staff": {
+        "pickers": 3,
+        "lifts": 2,
+        "packers": 1
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.18098914036220698,
+            "shipped": 256.53125,
+            "late": 338.03125,
+            "unfinished": 160.15625,
+            "mean_lead": 124.14956924917239,
+            "p90_lead": 229.36145833333333,
+            "util_pick": 0.8413599537037038,
+            "util_lifts": 0.7911263020833333,
+            "util_pack": 0.9538226996527778,
+            "avg_ground_q": 6.835645616319445,
+            "avg_high_q": 2.494206814236111,
+            "avg_pack_q": 69.00674153645834,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 166.59375,
+            "missed_pack": 171.4375
+          },
+          "otd": {
+            "mean": 0.18098914036220698,
+            "lo": 0.16733249445616122,
+            "hi": 0.19464578626825274
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.18119200882381248,
+            "shipped": 256.6875,
+            "late": 337.9375,
+            "unfinished": 160,
+            "mean_lead": 123.90246898099285,
+            "p90_lead": 229.0953125,
+            "util_pick": 0.8695522280092592,
+            "util_lifts": 0.8033843315972222,
+            "util_pack": 0.9545345052083334,
+            "avg_ground_q": 4.743139105902777,
+            "avg_high_q": 3.5029231770833333,
+            "avg_pack_q": 79.17611653645834,
+            "switches": 8.28125,
+            "transfer_min": 24.84375,
+            "missed_intake": 0,
+            "missed_pick": 104.9375,
+            "missed_pack": 233
+          },
+          "otd": {
+            "mean": 0.18119200882381248,
+            "lo": 0.1677776553506394,
+            "hi": 0.19460636229698555
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.00020286846160547795,
+            "lo": -0.001021503141395813,
+            "hi": 0.001427240064606769
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.18186592818342526,
+            "shipped": 256.75,
+            "late": 337.65625,
+            "unfinished": 159.9375,
+            "mean_lead": 123.85431583343453,
+            "p90_lead": 229.02239583333335,
+            "util_pick": 0.8599142795138889,
+            "util_lifts": 0.7955105251736111,
+            "util_pack": 0.9546864149305555,
+            "avg_ground_q": 5.020734592013889,
+            "avg_high_q": 3.115270182291667,
+            "avg_pack_q": 75.64887369791667,
+            "switches": 4,
+            "transfer_min": 12.0,
+            "missed_intake": 0,
+            "missed_pick": 126.3125,
+            "missed_pack": 211.34375
+          },
+          "otd": {
+            "mean": 0.18186592818342526,
+            "lo": 0.168463426272167,
+            "hi": 0.1952684300946835
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0008767878212182613,
+            "lo": -0.0008086897935849317,
+            "hi": 0.0025622654360214544
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.1811105295614548,
+            "shipped": 256.6875,
+            "late": 337.96875,
+            "unfinished": 160,
+            "mean_lead": 123.89701873067949,
+            "p90_lead": 229.0953125,
+            "util_pick": 0.8761176215277777,
+            "util_lifts": 0.8083062065972222,
+            "util_pack": 0.9545345052083334,
+            "avg_ground_q": 4.832554253472222,
+            "avg_high_q": 3.598996310763889,
+            "avg_pack_q": 78.80485460069444,
+            "switches": 11.59375,
+            "transfer_min": 34.78125,
+            "missed_intake": 0,
+            "missed_pick": 107.75,
+            "missed_pack": 230.21875
+          },
+          "otd": {
+            "mean": 0.1811105295614548,
+            "lo": 0.1677052631382536,
+            "hi": 0.194515795984656
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.00012138919924780615,
+            "lo": -0.0010740998131396594,
+            "hi": 0.0013168782116352716
+          },
+          "vs_one": {
+            "mean": -8.14792623576718e-05,
+            "lo": -0.0004987208077017235,
+            "hi": 0.00033576228298637985
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.1823759651275161,
+            "shipped": 256.75,
+            "late": 337.4375,
+            "unfinished": 159.9375,
+            "mean_lead": 123.85392792059979,
+            "p90_lead": 229.02239583333335,
+            "util_pick": 0.8636519820601852,
+            "util_lifts": 0.7976589626736111,
+            "util_pack": 0.9546864149305555,
+            "avg_ground_q": 4.602216796875,
+            "avg_high_q": 3.366252170138889,
+            "avg_pack_q": 76.13938585069444,
+            "switches": 5.65625,
+            "transfer_min": 16.96875,
+            "missed_intake": 0,
+            "missed_pick": 123.34375,
+            "missed_pack": 214.09375
+          },
+          "otd": {
+            "mean": 0.1823759651275161,
+            "lo": 0.169068273235492,
+            "hi": 0.1956836570195402
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0013868247653091338,
+            "lo": -0.0004312162097245124,
+            "hi": 0.00320486574034278
+          },
+          "vs_one": {
+            "mean": 0.0005100369440908725,
+            "lo": -0.0006431073718451391,
+            "hi": 0.001663181260026884
+          }
+        }
+      }
+    },
+    {
+      "preset": "packing",
+      "variant": "worker",
+      "staff": {
+        "pickers": 4,
+        "lifts": 2,
+        "packers": 1
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.18218281311358825,
+            "shipped": 256.75,
+            "late": 337.53125,
+            "unfinished": 159.9375,
+            "mean_lead": 123.82265419130711,
+            "p90_lead": 229.00104166666668,
+            "util_pick": 0.639248046875,
+            "util_lifts": 0.7911263020833333,
+            "util_pack": 0.9547309027777777,
+            "avg_ground_q": 0.11982747395833333,
+            "avg_high_q": 2.494206814236111,
+            "avg_pack_q": 91.31794813368056,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 39.71875,
+            "missed_pack": 297.8125
+          },
+          "otd": {
+            "mean": 0.18218281311358825,
+            "lo": 0.16877664731867892,
+            "hi": 0.19558897890849758
+          },
+          "vs_base": {
+            "mean": 0.0011936727513812513,
+            "lo": -0.0006042786740768815,
+            "hi": 0.0029916241768393843
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.1822605494319962,
+            "shipped": 256.75,
+            "late": 337.5,
+            "unfinished": 159.9375,
+            "mean_lead": 123.82263192615007,
+            "p90_lead": 229.00104166666668,
+            "util_pick": 0.639736328125,
+            "util_lifts": 0.7916145833333333,
+            "util_pack": 0.9547309027777777,
+            "avg_ground_q": 0.11905164930555556,
+            "avg_high_q": 2.5032248263888888,
+            "avg_pack_q": 91.25538194444445,
+            "switches": 0.3125,
+            "transfer_min": 0.9375,
+            "missed_intake": 0,
+            "missed_pick": 39.875,
+            "missed_pack": 297.625
+          },
+          "otd": {
+            "mean": 0.1822605494319962,
+            "lo": 0.16886358627361134,
+            "hi": 0.19565751259038108
+          },
+          "vs_base": {
+            "mean": 0.0010685406081837332,
+            "lo": -0.0004408970619439888,
+            "hi": 0.0025779782783114553
+          },
+          "vs_fixed": {
+            "mean": 7.773631840795985e-05,
+            "lo": -8.08079482584269e-05,
+            "hi": 0.0002362805850743466
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.1822605494319962,
+            "shipped": 256.75,
+            "late": 337.5,
+            "unfinished": 159.9375,
+            "mean_lead": 123.82263192615007,
+            "p90_lead": 229.00104166666668,
+            "util_pick": 0.639736328125,
+            "util_lifts": 0.7916145833333333,
+            "util_pack": 0.9547309027777777,
+            "avg_ground_q": 0.11905164930555556,
+            "avg_high_q": 2.5032248263888888,
+            "avg_pack_q": 91.25538194444445,
+            "switches": 0.3125,
+            "transfer_min": 0.9375,
+            "missed_intake": 0,
+            "missed_pick": 39.875,
+            "missed_pack": 297.625
+          },
+          "otd": {
+            "mean": 0.1822605494319962,
+            "lo": 0.16886358627361134,
+            "hi": 0.19565751259038108
+          },
+          "vs_base": {
+            "mean": 0.0003946212485709498,
+            "lo": -0.00033884778033397027,
+            "hi": 0.00112809027747587
+          },
+          "vs_fixed": {
+            "mean": 7.773631840795985e-05,
+            "lo": -8.08079482584269e-05,
+            "hi": 0.0002362805850743466
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.1822605494319962,
+            "shipped": 256.75,
+            "late": 337.5,
+            "unfinished": 159.9375,
+            "mean_lead": 123.82232218814502,
+            "p90_lead": 229.00104166666668,
+            "util_pick": 0.640029296875,
+            "util_lifts": 0.7919075520833333,
+            "util_pack": 0.9547309027777777,
+            "avg_ground_q": 0.11861002604166666,
+            "avg_high_q": 2.503560112847222,
+            "avg_pack_q": 91.25296332465278,
+            "switches": 0.5,
+            "transfer_min": 1.5,
+            "missed_intake": 0,
+            "missed_pick": 39.875,
+            "missed_pack": 297.625
+          },
+          "otd": {
+            "mean": 0.1822605494319962,
+            "lo": 0.16886358627361134,
+            "hi": 0.19565751259038108
+          },
+          "vs_base": {
+            "mean": 0.001150019870541405,
+            "lo": -0.00034177077350879405,
+            "hi": 0.002641810514591604
+          },
+          "vs_fixed": {
+            "mean": 7.773631840795985e-05,
+            "lo": -8.08079482584269e-05,
+            "hi": 0.0002362805850743466
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.1822605494319962,
+            "shipped": 256.75,
+            "late": 337.5,
+            "unfinished": 159.9375,
+            "mean_lead": 123.82232218814502,
+            "p90_lead": 229.00104166666668,
+            "util_pick": 0.640029296875,
+            "util_lifts": 0.7919075520833333,
+            "util_pack": 0.9547309027777777,
+            "avg_ground_q": 0.118583984375,
+            "avg_high_q": 2.5036382378472224,
+            "avg_pack_q": 91.25241644965278,
+            "switches": 0.5,
+            "transfer_min": 1.5,
+            "missed_intake": 0,
+            "missed_pick": 39.875,
+            "missed_pack": 297.625
+          },
+          "otd": {
+            "mean": 0.1822605494319962,
+            "lo": 0.16886358627361134,
+            "hi": 0.19565751259038108
+          },
+          "vs_base": {
+            "mean": -0.0001154156955199227,
+            "lo": -0.001287333934739875,
+            "hi": 0.0010565025437000296
+          },
+          "vs_fixed": {
+            "mean": 7.773631840795985e-05,
+            "lo": -8.08079482584269e-05,
+            "hi": 0.0002362805850743466
+          },
+          "vs_one": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    {
+      "preset": "packing",
+      "variant": "lift",
+      "staff": {
+        "pickers": 3,
+        "lifts": 3,
+        "packers": 1
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.18098914036220698,
+            "shipped": 256.53125,
+            "late": 338.03125,
+            "unfinished": 160.15625,
+            "mean_lead": 124.14956924917239,
+            "p90_lead": 229.36145833333333,
+            "util_pick": 0.8413599537037038,
+            "util_lifts": 0.5274175347222222,
+            "util_pack": 0.9538226996527778,
+            "avg_ground_q": 6.835645616319445,
+            "avg_high_q": 2.494206814236111,
+            "avg_pack_q": 69.00674153645834,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 166.59375,
+            "missed_pack": 171.4375
+          },
+          "otd": {
+            "mean": 0.18098914036220698,
+            "lo": 0.16733249445616122,
+            "hi": 0.19464578626825274
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.18119200882381248,
+            "shipped": 256.6875,
+            "late": 337.9375,
+            "unfinished": 160,
+            "mean_lead": 123.90246898099285,
+            "p90_lead": 229.0953125,
+            "util_pick": 0.8695522280092592,
+            "util_lifts": 0.5355895543981481,
+            "util_pack": 0.9545345052083334,
+            "avg_ground_q": 4.743139105902777,
+            "avg_high_q": 3.5029231770833333,
+            "avg_pack_q": 79.17611653645834,
+            "switches": 8.28125,
+            "transfer_min": 24.84375,
+            "missed_intake": 0,
+            "missed_pick": 104.9375,
+            "missed_pack": 233
+          },
+          "otd": {
+            "mean": 0.18119200882381248,
+            "lo": 0.1677776553506394,
+            "hi": 0.19460636229698555
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.00020286846160547795,
+            "lo": -0.001021503141395813,
+            "hi": 0.001427240064606769
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.18186592818342526,
+            "shipped": 256.75,
+            "late": 337.65625,
+            "unfinished": 159.9375,
+            "mean_lead": 123.85431583343453,
+            "p90_lead": 229.02239583333335,
+            "util_pick": 0.8599142795138889,
+            "util_lifts": 0.5303403501157408,
+            "util_pack": 0.9546864149305555,
+            "avg_ground_q": 5.020734592013889,
+            "avg_high_q": 3.115270182291667,
+            "avg_pack_q": 75.64887369791667,
+            "switches": 4,
+            "transfer_min": 12.0,
+            "missed_intake": 0,
+            "missed_pick": 126.3125,
+            "missed_pack": 211.34375
+          },
+          "otd": {
+            "mean": 0.18186592818342526,
+            "lo": 0.168463426272167,
+            "hi": 0.1952684300946835
+          },
+          "vs_base": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "vs_fixed": {
+            "mean": 0.0008767878212182613,
+            "lo": -0.0008086897935849317,
+            "hi": 0.0025622654360214544
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.18095505692463887,
+            "shipped": 256.6875,
+            "late": 338.03125,
+            "unfinished": 160,
+            "mean_lead": 123.91406041800327,
+            "p90_lead": 229.1140625,
+            "util_pick": 0.8773546006944445,
+            "util_lifts": 0.5394567418981482,
+            "util_pack": 0.9544954427083333,
+            "avg_ground_q": 4.9101790364583335,
+            "avg_high_q": 3.6173719618055555,
+            "avg_pack_q": 78.52482096354167,
+            "switches": 12.1875,
+            "transfer_min": 36.5625,
+            "missed_intake": 0,
+            "missed_pick": 109.375,
+            "missed_pack": 228.65625
+          },
+          "otd": {
+            "mean": 0.18095505692463887,
+            "lo": 0.16753131761375056,
+            "hi": 0.19437879623552717
+          },
+          "vs_base": {
+            "mean": -0.00015547263681592056,
+            "lo": -0.00047256117014869584,
+            "hi": 0.00016161589651685472
+          },
+          "vs_fixed": {
+            "mean": -3.408343756811441e-05,
+            "lo": -0.0012303339579025586,
+            "hi": 0.0011621670827663298
+          },
+          "vs_one": {
+            "mean": -0.00023695189917359236,
+            "lo": -0.0007577552082798474,
+            "hi": 0.0002838514099326627
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.1818337266606623,
+            "shipped": 256.75,
+            "late": 337.65625,
+            "unfinished": 159.9375,
+            "mean_lead": 123.8766859069698,
+            "p90_lead": 229.04114583333333,
+            "util_pick": 0.8683463541666666,
+            "util_lifts": 0.5342534722222222,
+            "util_pack": 0.9546473524305555,
+            "avg_ground_q": 5.009165581597222,
+            "avg_high_q": 3.1833062065972224,
+            "avg_pack_q": 74.87578884548611,
+            "switches": 7.6875,
+            "transfer_min": 23.0625,
+            "missed_intake": 0,
+            "missed_pick": 129.96875,
+            "missed_pack": 207.6875
+          },
+          "otd": {
+            "mean": 0.1818337266606623,
+            "lo": 0.16844754850022295,
+            "hi": 0.19521990482110166
+          },
+          "vs_base": {
+            "mean": -0.0005422384668538225,
+            "lo": -0.0010868179657911115,
+            "hi": 2.341032083466414e-06
+          },
+          "vs_fixed": {
+            "mean": 0.0008445862984553113,
+            "lo": -0.0010789149248359568,
+            "hi": 0.0027680875217465793
+          },
+          "vs_one": {
+            "mean": -3.220152276295005e-05,
+            "lo": -0.0013362442194708628,
+            "hi": 0.0012718411739449627
+          }
+        }
+      }
+    },
+    {
+      "preset": "packing",
+      "variant": "both",
+      "staff": {
+        "pickers": 4,
+        "lifts": 3,
+        "packers": 1
+      },
+      "fixed": {
+        "ground": 2,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.18218281311358825,
+            "shipped": 256.75,
+            "late": 337.53125,
+            "unfinished": 159.9375,
+            "mean_lead": 123.82265419130711,
+            "p90_lead": 229.00104166666668,
+            "util_pick": 0.639248046875,
+            "util_lifts": 0.5274175347222222,
+            "util_pack": 0.9547309027777777,
+            "avg_ground_q": 0.11982747395833333,
+            "avg_high_q": 2.494206814236111,
+            "avg_pack_q": 91.31794813368056,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 39.71875,
+            "missed_pack": 297.8125
+          },
+          "otd": {
+            "mean": 0.18218281311358825,
+            "lo": 0.16877664731867892,
+            "hi": 0.19558897890849758
+          },
+          "vs_base": {
+            "mean": 0.0011936727513812513,
+            "lo": -0.0006042786740768815,
+            "hi": 0.0029916241768393843
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.1822605494319962,
+            "shipped": 256.75,
+            "late": 337.5,
+            "unfinished": 159.9375,
+            "mean_lead": 123.82263192615007,
+            "p90_lead": 229.00104166666668,
+            "util_pick": 0.639736328125,
+            "util_lifts": 0.5277430555555556,
+            "util_pack": 0.9547309027777777,
+            "avg_ground_q": 0.11905164930555556,
+            "avg_high_q": 2.5032248263888888,
+            "avg_pack_q": 91.25538194444445,
+            "switches": 0.3125,
+            "transfer_min": 0.9375,
+            "missed_intake": 0,
+            "missed_pick": 39.875,
+            "missed_pack": 297.625
+          },
+          "otd": {
+            "mean": 0.1822605494319962,
+            "lo": 0.16886358627361134,
+            "hi": 0.19565751259038108
+          },
+          "vs_base": {
+            "mean": 0.0010685406081837332,
+            "lo": -0.0004408970619439888,
+            "hi": 0.0025779782783114553
+          },
+          "vs_fixed": {
+            "mean": 7.773631840795985e-05,
+            "lo": -8.08079482584269e-05,
+            "hi": 0.0002362805850743466
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.1822605494319962,
+            "shipped": 256.75,
+            "late": 337.5,
+            "unfinished": 159.9375,
+            "mean_lead": 123.82263192615007,
+            "p90_lead": 229.00104166666668,
+            "util_pick": 0.639736328125,
+            "util_lifts": 0.5277430555555556,
+            "util_pack": 0.9547309027777777,
+            "avg_ground_q": 0.11905164930555556,
+            "avg_high_q": 2.5032248263888888,
+            "avg_pack_q": 91.25538194444445,
+            "switches": 0.3125,
+            "transfer_min": 0.9375,
+            "missed_intake": 0,
+            "missed_pick": 39.875,
+            "missed_pack": 297.625
+          },
+          "otd": {
+            "mean": 0.1822605494319962,
+            "lo": 0.16886358627361134,
+            "hi": 0.19565751259038108
+          },
+          "vs_base": {
+            "mean": 0.0003946212485709498,
+            "lo": -0.00033884778033397027,
+            "hi": 0.00112809027747587
+          },
+          "vs_fixed": {
+            "mean": 7.773631840795985e-05,
+            "lo": -8.08079482584269e-05,
+            "hi": 0.0002362805850743466
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.18202959370339283,
+            "shipped": 256.75,
+            "late": 337.59375,
+            "unfinished": 159.9375,
+            "mean_lead": 123.82777908218735,
+            "p90_lead": 229.00104166666668,
+            "util_pick": 0.667080078125,
+            "util_lifts": 0.5462977430555556,
+            "util_pack": 0.9547309027777777,
+            "avg_ground_q": 0.7641091579861111,
+            "avg_high_q": 0.6987706163194445,
+            "avg_pack_q": 100.87553385416666,
+            "switches": 17.8125,
+            "transfer_min": 53.4375,
+            "missed_intake": 0,
+            "missed_pick": 3,
+            "missed_pack": 334.59375
+          },
+          "otd": {
+            "mean": 0.18202959370339283,
+            "lo": 0.16864910230600919,
+            "hi": 0.19541008510077648
+          },
+          "vs_base": {
+            "mean": 0.0009190641419380445,
+            "lo": -0.0006515226324206613,
+            "hi": 0.00248965091629675
+          },
+          "vs_fixed": {
+            "mean": -0.00015321941019540066,
+            "lo": -0.00037061725164121823,
+            "hi": 6.417843125041688e-05
+          },
+          "vs_one": {
+            "mean": -0.0002309557286033605,
+            "lo": -0.0005789442123848233,
+            "hi": 0.00011703275517810228
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.18188074283211908,
+            "shipped": 256.75,
+            "late": 337.65625,
+            "unfinished": 159.9375,
+            "mean_lead": 123.82697451870185,
+            "p90_lead": 229.00104166666668,
+            "util_pick": 0.662587890625,
+            "util_lifts": 0.5432378472222222,
+            "util_pack": 0.9547309027777777,
+            "avg_ground_q": 0.7005902777777778,
+            "avg_high_q": 0.6197710503472222,
+            "avg_pack_q": 100.33511284722222,
+            "switches": 14.9375,
+            "transfer_min": 44.8125,
+            "missed_intake": 0,
+            "missed_pick": 6.5,
+            "missed_pack": 331.15625
+          },
+          "otd": {
+            "mean": 0.18188074283211908,
+            "lo": 0.1685475870238053,
+            "hi": 0.19521389864043287
+          },
+          "vs_base": {
+            "mean": -0.0004952222953970506,
+            "lo": -0.0017470355431681102,
+            "hi": 0.000756590952374009
+          },
+          "vs_fixed": {
+            "mean": -0.00030207028146916805,
+            "lo": -0.0005949003814540927,
+            "hi": -9.240181484243472e-06
+          },
+          "vs_one": {
+            "mean": -0.0003798065998771279,
+            "lo": -0.0007753800813112876,
+            "hi": 1.5766881557031703e-05
+          }
+        }
+      }
+    },
+    {
+      "preset": "packing",
+      "variant": "packer",
+      "staff": {
+        "pickers": 3,
+        "lifts": 2,
+        "packers": 2
+      },
+      "fixed": {
+        "ground": 1,
+        "high": 2
+      },
+      "policies": {
+        "fixed": {
+          "metrics": {
+            "otd": 0.5628079276253488,
+            "shipped": 398.53125,
+            "late": 181.75,
+            "unfinished": 18.15625,
+            "mean_lead": 60.47115760791316,
+            "p90_lead": 93.175,
+            "util_pick": 0.8413599537037038,
+            "util_lifts": 0.7911263020833333,
+            "util_pack": 0.7393820529513889,
+            "avg_ground_q": 6.835645616319445,
+            "avg_high_q": 2.494206814236111,
+            "avg_pack_q": 2.5092567274305555,
+            "switches": 0,
+            "transfer_min": 0.0,
+            "missed_intake": 0,
+            "missed_pick": 166.59375,
+            "missed_pack": 15.15625
+          },
+          "otd": {
+            "mean": 0.5628079276253488,
+            "lo": 0.5041685143552598,
+            "hi": 0.6214473408954378
+          },
+          "vs_base": {
+            "mean": 0.3818187872631419,
+            "lo": 0.32613996869396134,
+            "hi": 0.43749760583232244
+          },
+          "vs_fixed": {
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "queue": {
+          "metrics": {
+            "otd": 0.6975756484221266,
+            "shipped": 414.34375,
+            "late": 126.65625,
+            "unfinished": 2.34375,
+            "mean_lead": 51.0065512237664,
+            "p90_lead": 78.00677083333333,
+            "util_pick": 0.8695522280092592,
+            "util_lifts": 0.8033843315972222,
+            "util_pack": 0.7680490451388888,
+            "avg_ground_q": 4.743139105902777,
+            "avg_high_q": 3.5029231770833333,
+            "avg_pack_q": 3.620910373263889,
+            "switches": 8.28125,
+            "transfer_min": 24.84375,
+            "missed_intake": 0,
+            "missed_pick": 104.9375,
+            "missed_pack": 21.71875
+          },
+          "otd": {
+            "mean": 0.6975756484221266,
+            "lo": 0.6356147542027449,
+            "hi": 0.7595365426415083
+          },
+          "vs_base": {
+            "mean": 0.5163836395983141,
+            "lo": 0.45850755864968373,
+            "hi": 0.5742597205469445
+          },
+          "vs_fixed": {
+            "mean": 0.13476772079677773,
+            "lo": 0.09650184889908356,
+            "hi": 0.1730335926944719
+          }
+        },
+        "risk": {
+          "metrics": {
+            "otd": 0.7005709572561971,
+            "shipped": 413.15625,
+            "late": 125.21875,
+            "unfinished": 3.53125,
+            "mean_lead": 51.227839548472744,
+            "p90_lead": 77.65520833333333,
+            "util_pick": 0.8648741319444444,
+            "util_lifts": 0.7996424696180555,
+            "util_pack": 0.7656103515625,
+            "avg_ground_q": 4.010793185763889,
+            "avg_high_q": 3.943466796875,
+            "avg_pack_q": 3.7402864583333333,
+            "switches": 6.21875,
+            "transfer_min": 18.65625,
+            "missed_intake": 0,
+            "missed_pick": 105.125,
+            "missed_pack": 20.09375
+          },
+          "otd": {
+            "mean": 0.7005709572561971,
+            "lo": 0.6392542182228971,
+            "hi": 0.7618876962894972
+          },
+          "vs_base": {
+            "mean": 0.5187050290727719,
+            "lo": 0.46155821166463856,
+            "hi": 0.5758518464809054
+          },
+          "vs_fixed": {
+            "mean": 0.1377630296308483,
+            "lo": 0.09674968041532683,
+            "hi": 0.17877637884636977
+          }
+        },
+        "all_queue": {
+          "metrics": {
+            "otd": 0.6960909980349103,
+            "shipped": 414.03125,
+            "late": 127.34375,
+            "unfinished": 2.65625,
+            "mean_lead": 51.2395366140874,
+            "p90_lead": 77.90052083333333,
+            "util_pick": 0.8761176215277777,
+            "util_lifts": 0.8083062065972222,
+            "util_pack": 0.7676068793402777,
+            "avg_ground_q": 4.832554253472222,
+            "avg_high_q": 3.598996310763889,
+            "avg_pack_q": 3.4765776909722224,
+            "switches": 11.59375,
+            "transfer_min": 34.78125,
+            "missed_intake": 0,
+            "missed_pick": 107.75,
+            "missed_pack": 19.59375
+          },
+          "otd": {
+            "mean": 0.6960909980349103,
+            "lo": 0.6330854657322337,
+            "hi": 0.7590965303375868
+          },
+          "vs_base": {
+            "mean": 0.5149804684734555,
+            "lo": 0.4562322662397428,
+            "hi": 0.5737286707071682
+          },
+          "vs_fixed": {
+            "mean": 0.13328307040956144,
+            "lo": 0.09672148989618061,
+            "hi": 0.16984465092294226
+          },
+          "vs_one": {
+            "mean": -0.001484650387216289,
+            "lo": -0.00921272113363528,
+            "hi": 0.006243420359202701
+          }
+        },
+        "all_risk": {
+          "metrics": {
+            "otd": 0.6946844087124772,
+            "shipped": 413.78125,
+            "late": 127.78125,
+            "unfinished": 2.90625,
+            "mean_lead": 51.230705747207416,
+            "p90_lead": 77.99427083333333,
+            "util_pick": 0.8690310329861111,
+            "util_lifts": 0.8030908203125,
+            "util_pack": 0.7670106336805556,
+            "avg_ground_q": 3.688373480902778,
+            "avg_high_q": 4.242651909722222,
+            "avg_pack_q": 3.824099392361111,
+            "switches": 8.0625,
+            "transfer_min": 24.1875,
+            "missed_intake": 0,
+            "missed_pick": 104.78125,
+            "missed_pack": 23
+          },
+          "otd": {
+            "mean": 0.6946844087124772,
+            "lo": 0.6320122136003082,
+            "hi": 0.7573566038246461
+          },
+          "vs_base": {
+            "mean": 0.512308443584961,
+            "lo": 0.45385595805346757,
+            "hi": 0.5707609291164544
+          },
+          "vs_fixed": {
+            "mean": 0.13187648108712827,
+            "lo": 0.09001230664475987,
+            "hi": 0.17374065552949666
+          },
+          "vs_one": {
+            "mean": -0.00588654854372004,
+            "lo": -0.020590953991752564,
+            "hi": 0.008817856904312483
+          }
+        }
+      }
+    }
+  ]
+}

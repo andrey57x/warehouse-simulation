@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Модель склада</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell top-inner">
+      <a class="brand" href="#simulation" aria-label="Модель склада, ход смены">
+        <span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Модель склада</span>
+      </a>
+      <nav aria-label="Разделы">
+        <a href="#simulation" data-page="simulation">Ход смены</a>
+        <a href="#experiments" data-page="experiments">Эксперименты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="page-simulation">
+      <div class="section-head">
+        <div><h1>Работа склада</h1><p id="scenario-note">Выберите сценарий и запустите анимацию.</p></div>
+        <a class="view-link" id="to-experiment" href="#experiments">Сравнить результаты <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="control-grid" id="preset-controls">
+        <label>Сценарий<select id="preset"></select></label>
+        <label>Распределение сотрудников<select id="strategy"></select></label>
+        <label>Ресурсы<select id="staff"></select></label>
+      </div>
+      <section id="live-controls" class="live-controls" aria-label="Основные параметры расчёта" hidden>
+        <div class="live-grid">
+          <label>Комплектовщики<input id="pickers" type="number" min="3" max="8" step="1" form="custom-form" required></label>
+          <label>Подъёмники<input id="lifts" type="number" min="1" max="8" step="1" form="custom-form" required></label>
+          <label>Упаковщики<input id="packers" type="number" min="1" max="10" step="1" form="custom-form" required></label>
+          <label>Заказов в минуту<input id="rate" type="number" min=".02" max="2.5" step=".01" form="custom-form" required></label>
+          <a class="view-link settings-link" id="open-settings" href="#custom-panel">Все параметры ↓</a>
+        </div>
+        <div class="run-row">
+          <p id="run-status" class="muted" role="status" aria-live="polite"></p>
+          <button class="quiet" id="week-run" type="button">Рабочая неделя</button>
+        </div>
+      </section>
+      <p id="run-error" class="error" hidden role="alert"></p>
+
+      <section class="stage" aria-label="Анимация склада">
+        <div class="stage-main">
+          <div class="stage-head"><h2>План склада</h2><div id="roster" class="roster"></div></div>
+          <canvas id="map" aria-label="Слева наземный отбор, справа высотный. В центре накопитель, ниже упаковка и передача в отгрузку."></canvas>
+          <div class="map-key"><span><i class="dot moving"></i>Переход</span><span><i class="dot resting"></i>Перерыв</span><span><i class="dot repair"></i>Ремонт</span><span>Л — подъёмник, Я — ярус</span></div>
+          <div class="transport">
+            <button class="primary" id="play" type="button" disabled>▶ Пуск</button>
+            <button class="quiet icon-button" id="reset" type="button" aria-label="В начало расчёта" title="В начало расчёта" disabled>↺</button>
+            <output id="time" for="scrub">08:00</output>
+            <input id="scrub" type="range" min="0" max="28800" step="1" value="0" aria-label="Время расчёта" disabled>
+            <select id="speed" aria-label="Скорость анимации"><option value="30">30×</option><option value="90">90×</option><option value="240">240×</option><option value="600">600×</option><option value="1800">1800×</option><option value="7200">7200×</option></select>
+          </div>
+          <select id="shift-select" aria-label="Перейти к смене" hidden></select>
+        </div>
+        <aside class="stage-side">
+          <h2>Очереди сейчас</h2>
+          <dl class="queue-list">
+            <div><dt><i class="dot ground"></i>Наземный отбор</dt><dd id="q-ground">0</dd></div>
+            <div><dt><i class="dot high"></i>Высотный отбор</dt><dd id="q-high">0</dd></div>
+            <div><dt><i class="dot buffer"></i>Неполные волны</dt><dd id="q-buffer">0</dd></div>
+            <div><dt><i class="dot pack"></i>На упаковку</dt><dd id="q-pack">0</dd></div>
+          </dl>
+          <div class="equipment"><span>Подъёмники заняты</span><strong id="q-lifts">0</strong></div>
+          <div class="equipment" id="interruptions" hidden><span>Перерыв / ремонт</span><strong id="q-interruptions">0 / 0</strong></div>
+          <div class="live-event">
+            <h2>Что происходит</h2>
+            <strong id="event-title">Начало смены</strong>
+            <p id="event-detail">Здесь появятся переводы, сдача товара и просрочки.</p>
+          </div>
+          <button id="step" type="button" class="quiet" disabled>Следующее событие <span aria-hidden="true">→</span></button>
+        </aside>
+      </section>
+
+      <div class="under-stage">
+        <dl class="shift-stats">
+          <div><dt>Поступило</dt><dd id="k-arrived">0</dd></div>
+          <div><dt>Передано в отгрузку</dt><dd id="k-shipped">0</dd></div>
+          <div><dt>Просрочено</dt><dd id="k-late">0</dd></div>
+          <div><dt>В срок за весь период</dt><dd id="k-otd">—</dd></div>
+        </dl>
+        <div class="mix-box" id="mix-box"></div>
+      </div>
+
+      <details class="drawer" id="crew" hidden>
+        <summary>Темп сотрудников</summary>
+        <div class="drawer-body" id="crew-paces"></div>
+      </details>
+
+      <details class="drawer" id="comparison">
+        <summary>Итоги этого прогона</summary>
+        <div class="drawer-body" id="single-results"></div>
+      </details>
+
+      <details class="drawer" id="custom-panel">
+        <summary>Подробные настройки и загрузка CSV</summary>
+        <form id="custom-form" class="drawer-body">
+          <p class="muted">Python пересчитывает модель после паузы во вводе. Поступление и сроки в CSV указываются в рабочих минутах от начала расчёта.</p>
+          <fieldset>
+            <legend>Смена и поток заказов</legend>
+            <div class="custom-grid" id="flow-settings">
+              <label>Профиль поступления<select id="profile"><option value="peak">Пики в течение смены</option><option value="flat">Равномерный</option></select></label>
+              <label>Спрос по ярусам<select id="demand-mix"></select></label>
+            </div>
+            <div id="tier-settings" class="custom-grid tier-settings" hidden>
+              <label>Ярус 1, %<input id="tier-1" type="number" min="0" max="100" step=".1" required disabled></label>
+              <label>Ярус 2, %<input id="tier-2" type="number" min="0" max="100" step=".1" required disabled></label>
+              <label>Ярус 3, %<input id="tier-3" type="number" min="0" max="100" step=".1" required disabled></label>
+              <output id="tier-total" class="muted"></output>
+            </div>
+          </fieldset>
+          <fieldset><legend>Комплектация и перемещения</legend><div class="custom-grid" id="pick-settings"></div></fieldset>
+          <fieldset><legend>Упаковка</legend><div class="custom-grid" id="pack-settings"></div></fieldset>
+          <fieldset><legend>Случайность, перерывы и поломки</legend><div class="custom-grid" id="stochastic-settings"></div></fieldset>
+          <fieldset><legend>Собственные данные</legend><div class="custom-grid">
+            <label>Заказы (CSV)<input id="orders-file" type="file" accept=".csv,text/csv"></label>
+            <label>Размещение (CSV)<input id="locations-file" type="file" accept=".csv,text/csv"></label>
+          </div><div class="row-actions"><button type="button" id="clear-files" class="quiet">Очистить CSV</button><a href="/data/orders_demo.csv" download>Пример заказов</a><a href="/data/locations.csv" download>Пример размещения</a></div></fieldset>
+          <div class="row-actions"><button type="submit" class="primary">Пересчитать сейчас</button><button type="button" id="reset-config" class="quiet">Вернуть настройки сценария</button></div>
+          <p id="settings-status" class="muted" aria-live="polite"></p>
+        </form>
+      </details>
+      <p id="offline-note" class="muted" hidden>Для собственного прогона с CSV и произвольными параметрами запустите run.cmd.</p>
+    </section>
+
+    <section id="page-experiments" hidden>
+      <div class="section-head"><div><h1>Эксперименты</h1><p id="experiment-note">Серия по стандартным сценариям курсовой.</p></div></div>
+      <div class="experiment-controls control-grid">
+        <label>Сценарий<select id="experiment-preset"></select></label>
+        <label>Распределение сотрудников<select id="experiment-policy"></select></label>
+      </div>
+      <div id="experiment-results"></div>
+      <div class="row-actions">
+        <a href="/results/summary.csv" download>Сводная таблица ↓</a>
+        <a href="/results/replications.csv" download>Результаты всех смен ↓</a>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
+
